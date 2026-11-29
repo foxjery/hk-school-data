@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-11-27T10:13:53Z",
+ "updated_at": "2026-11-29T15:40:13Z",
  "note": "F13 遠端修正增量（3.12）。corrections=存量連結修正(原 LinkCorrection)；backfills=老用戶補掛(原 MonitorURLBackfill)；demotes=URL 替換/退役。updated_at 用 UTC ISO8601，推送紀律見 docs/監控三層自動化設計書.md §3.1。",
  "corrections": [
   {
@@ -826,6 +826,26 @@
    "school": "207",
    "url": "https://www.mosttss.edu.hk/tc/content.php?wid=108",
    "label": "馬鞍山崇真中學中一入學講座暨資訊日詳情（2026-12-12 上午 9:30–12:30／下午 2:00–5:00）"
+  },
+  {
+   "school": "21",
+   "url": "https://www.ppaulvi.edu.hk/en/s1-admission",
+   "label": "保祿六世書院招生頁（SAI diff 自動轉換 2026-11-29）"
+  },
+  {
+   "school": "112",
+   "url": "https://www.ccpass.edu.hk/admission/index_admission_s1.php",
+   "label": "港九潮州公會中學招生頁（SAI diff 自動轉換 2026-11-29）"
+  },
+  {
+   "school": "170",
+   "url": "https://www.hodao.edu.hk/page/1150/?mid=9&m=2316809755395&s=5441529894616",
+   "label": "可道中學（嗇色園主辦）監控頁（SAI diff 自動轉換 2026-11-29）"
+  },
+  {
+   "school": "314",
+   "url": "https://www.sbc.edu.hk/en/form-1-places",
+   "label": "聖文德書院監控頁（SAI diff 自動轉換 2026-11-29）"
   }
  ],
  "demotes": [
@@ -1128,6 +1148,86 @@
    "school": "303",
    "url": "https://www.stmarks.edu.hk/web/en/site/view?name=Open+Day+",
    "reason": "校網頁面改名，舊址 404（T-027 批③ 2026-11-16）"
+  },
+  {
+   "school": "14",
+   "url": "https://www.plklfc.edu.hk/en/admission-talk-and-open%C2%A0day-rescheduled",
+   "reason": "2026-11-29 R-004 處置：403，真瀏覽器同擋"
+  },
+  {
+   "school": "21",
+   "url": "https://www.ppaulvi.edu.hk/en/newsletters",
+   "reason": "2026-11-29 R-004 處置：403，改由 announcements 頁監控"
+  },
+  {
+   "school": "75",
+   "url": "https://drive.google.com/uc?export=download&id=1me607zW6obSHt5b_s0YvsoXIrOVadsrl",
+   "reason": "2026-11-29 R-004 處置：2026-27 屆舊須知"
+  },
+  {
+   "school": "108",
+   "url": "https://www.qmss.edu.hk/tc/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A",
+   "reason": "2026-11-29 R-004 處置：招標公告，非招生且 403"
+  },
+  {
+   "school": "115",
+   "url": "https://drive.google.com/uc?export=download&id=1YVsBhuVr9h0CEGkLzKO3qkTP-eTnbZm2",
+   "reason": "2026-11-29 R-004 處置：2026-27 屆舊申請表"
+  },
+  {
+   "school": "126",
+   "url": "https://drive.google.com/open?id=1PBsTPgiSv74Za9ncecd3XtwtU2Om4eyU&usp=drive_fs",
+   "reason": "2026-11-29 R-004 處置：檔案是投訴指引，非招生"
+  },
+  {
+   "school": "145",
+   "url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=psZUbk7fVE6f9bQUny7T7ATDUHc5sAxEjJPgdThOiwJUMzYzUEVDOE5RRE5ZSUhOV0Q3UU5SRzlINy4u&route=shorturl",
+   "reason": "2026-11-29 R-004 處置：表單已不存在"
+  },
+  {
+   "school": "170",
+   "url": "https://www.hodao.edu.hk/page/1153/",
+   "reason": "2026-11-29 R-004 處置：2026-27 升中活動舊屆頁"
+  },
+  {
+   "school": "196",
+   "url": "http://www.llcew.edu.hk/",
+   "reason": "2026-11-29 R-004 處置：靜態殼（鏈到小學網），改用 web.llcew.edu.hk"
+  },
+  {
+   "school": "234",
+   "url": "https://www.npc.edu.hk/tc/%E4%B8%AD%E4%B8%80%E8%BD%89%E6%A0%A1%E7%94%B3%E8%AB%8B",
+   "reason": "2026-11-29 R-004 處置：中一轉校申請頁 403"
+  },
+  {
+   "school": "314",
+   "url": "https://www.sbc.edu.hk/en/form-1-discretionary-places",
+   "reason": "2026-11-29 R-004 處置：403"
+  },
+  {
+   "school": "314",
+   "url": "https://www.sbc.edu.hk/en/latest_news/%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E6%94%B6%E7%94%9F%E9%9D%A2%E8%A9%A6%E4%BA%8B%E5%AE%9C",
+   "reason": "2026-11-29 R-004 處置：403"
+  },
+  {
+   "school": "331",
+   "url": "https://www.tswgss.edu.hk/latest_new/20262027%E5%AD%B8%E5%B9%B4-%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E6%94%B6%E9%9B%86%E8%81%B2%E6%98%8E",
+   "reason": "2026-11-29 R-004 處置：403／舊屆頁權限關閉"
+  },
+  {
+   "school": "331",
+   "url": "https://www.tswgss.edu.hk/latest_new/20262027%E5%AD%B8%E5%B9%B4-%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E8%A1%A8%E6%A0%BC",
+   "reason": "2026-11-29 R-004 處置：403／舊屆頁權限關閉"
+  },
+  {
+   "school": "331",
+   "url": "https://www.tswgss.edu.hk/latest_new/20262027%E5%AD%B8%E5%B9%B4-%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5",
+   "reason": "2026-11-29 R-004 處置：403／舊屆頁權限關閉"
+  },
+  {
+   "school": "346",
+   "url": "https://www.tmcss.edu.hk/",
+   "reason": "2026-11-29 R-004 處置：首頁僅 meta refresh，與招生頁重複"
   }
  ],
  "seeds": [
