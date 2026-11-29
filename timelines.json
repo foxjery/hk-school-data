@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-11-29T12:54:29Z",
+  "updated_at": "2026-11-29T14:58:43Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -2039,7 +2039,7 @@
           "extracted_at": "2026-04-29T14:21:19"
         },
         {
-          "type": "application_deadline",
+          "type": "notice",
           "date": "2025-11-25",
           "date_end": null,
           "label": "Deadline for registration for the Information Talk",
@@ -4416,7 +4416,7 @@
           "confidence": "high"
         },
         {
-          "type": "application_open",
+          "type": "notice",
           "date": "2026-11-06",
           "date_end": null,
           "label": "Open Day & Admissions Talks 報名開放（10:00）",
@@ -7130,7 +7130,7 @@
           "confidence": "high"
         },
         {
-          "type": "application_open",
+          "type": "registration",
           "date": "2026-07-09",
           "date_end": null,
           "label": "S1 registration",
@@ -7142,7 +7142,7 @@
           "extracted_at": "2026-08-28T09:52:02"
         },
         {
-          "type": "application_deadline",
+          "type": "registration",
           "date": "2026-07-10",
           "date_end": null,
           "label": "S1 registration",
@@ -7325,7 +7325,7 @@
           "confidence": "high"
         },
         {
-          "type": "application_open",
+          "type": "notice",
           "date": "2026-11-02",
           "date_end": null,
           "label": "Registration for Admission Seminars begins",
@@ -7337,7 +7337,7 @@
           "extracted_at": "2026-10-25T11:36:11"
         },
         {
-          "type": "application_deadline",
+          "type": "notice",
           "date": "2026-11-16",
           "date_end": null,
           "label": "Registration for Admission Seminars closes",
@@ -9507,7 +9507,7 @@
           ]
         },
         {
-          "type": "application_open",
+          "type": "notice",
           "date": "2026-11-02",
           "date_end": "2026-11-06",
           "label": "升中講座網上登記（11-02 09:00 至 11-06 17:00）",
@@ -9667,7 +9667,7 @@
           "confidence": "high"
         },
         {
-          "type": "application_open",
+          "type": "notice",
           "date": "2026-10-26",
           "date_end": null,
           "label": "升中講座報名開放（上午8時正，先報先得）",
@@ -9715,8 +9715,8 @@
           "date_end": null,
           "label": "中一自行分配學位申請 2026-2027",
           "academic_year": "2026-27",
-          "source_text": "01/12/2025\n\nSecondary One Discretionary Places Admission 2026-2027 中一自行分配學位申請 2026-2027",
-          "evidence_url": "https://www.ccchwc.edu.hk/en/latest_news",
+          "source_text": "From 1/12/2025 to 16/1/2026: Forms can be downloaded from the school website",
+          "evidence_url": "https://www.ccchwc.edu.hk/sites/default/files/2627_s1_dp_applicationform.pdf",
           "confidence": "high",
           "event_id": "452-2026_27-application_open-001",
           "extracted_at": "2026-10-25T12:11:29"
@@ -9734,10 +9734,10 @@
           "extracted_at": "2026-07-25T19:34:00"
         },
         {
-          "type": "info_day",
+          "type": "notice",
           "date": "2026-10-21",
           "date_end": null,
-          "label": "中一入學資訊日 2026",
+          "label": "公告發佈：中一入學資訊日 2026",
           "academic_year": "2027-28",
           "source_text": "21/10/2026\n\nS1 Admission Information Day 2026 中一入學資訊日 2026",
           "evidence_url": "https://www.ccchwc.edu.hk/en/latest_news",
@@ -9756,6 +9756,54 @@
           "confidence": "high",
           "event_id": "452-2027_28-info_day-001",
           "extracted_at": "2026-10-27T08:47:05"
+        },
+        {
+          "type": "application_open",
+          "date": "2026-01-02",
+          "date_end": "2026-01-16",
+          "label": "遞交中一自行分配學位申請",
+          "academic_year": "2026-27",
+          "source_text": "should be submitted to the school by hand or via the SSPA e-Platform during the period 2/1/2026 to 16/1/2026",
+          "evidence_url": "https://www.ccchwc.edu.hk/sites/default/files/2627_s1_dp_applicationform.pdf",
+          "confidence": "high",
+          "event_id": "452-2026_27-application_open-002",
+          "extracted_at": "2026-11-29T14:58:43"
+        },
+        {
+          "type": "application_deadline",
+          "date": "2026-01-16",
+          "date_end": null,
+          "label": "中一自行分配學位申請截止",
+          "academic_year": "2026-27",
+          "source_text": "2/1/2026 to 16/1/2026",
+          "evidence_url": "https://www.ccchwc.edu.hk/sites/default/files/2627_s1_dp_applicationform.pdf",
+          "confidence": "high",
+          "event_id": "452-2026_27-application_deadline-002",
+          "extracted_at": "2026-11-29T14:58:43"
+        },
+        {
+          "type": "interview",
+          "date": "2026-03-14",
+          "date_end": null,
+          "label": "中一自行分配學位面試",
+          "academic_year": "2026-27",
+          "source_text": "Interview Date: 14/3/2026 (Saturday morning)",
+          "evidence_url": "https://www.ccchwc.edu.hk/sites/default/files/2627_s1_dp_applicationform.pdf",
+          "confidence": "high",
+          "event_id": "452-2026_27-interview-001",
+          "extracted_at": "2026-11-29T14:58:43"
+        },
+        {
+          "type": "result",
+          "date": "2026-03-31",
+          "date_end": null,
+          "label": "中一自行分配學位正取結果通知",
+          "academic_year": "2026-27",
+          "source_text": "Successful Lists for Discretionary Places by letter and phone on 31/3/2026",
+          "evidence_url": "https://www.ccchwc.edu.hk/sites/default/files/2627_s1_dp_applicationform.pdf",
+          "confidence": "high",
+          "event_id": "452-2026_27-result-001",
+          "extracted_at": "2026-11-29T14:58:43"
         }
       ],
       "self_healing_active": false
@@ -10605,7 +10653,7 @@
           ]
         },
         {
-          "type": "application_open",
+          "type": "notice",
           "date": "2026-10-27",
           "date_end": null,
           "label": "資訊講座報名碼啟用（Admission code activated）",
@@ -15899,7 +15947,7 @@
           "confidence": "high"
         },
         {
-          "type": "application_open",
+          "type": "notice",
           "date": "2026-11-02",
           "date_end": null,
           "label": "Registration link available for S1 Admission Talk",
@@ -16577,7 +16625,7 @@
           "extracted_at": "2026-06-01T09:36:52"
         },
         {
-          "type": "application_deadline",
+          "type": "registration",
           "date": "2026-07-10",
           "date_end": null,
           "label": "S1 Registration Day",
@@ -16937,7 +16985,7 @@
           "confidence": "high"
         },
         {
-          "type": "application_open",
+          "type": "notice",
           "date": "2025-10-28",
           "date_end": null,
           "label": "Registration for Open Day opens",
@@ -18442,10 +18490,10 @@
         },
         {
           "academic_year": "2027-28",
-          "type": "application_open",
+          "type": "notice",
           "date": "2026-11-02",
           "date_end": "2026-11-20",
-          "label": "中一申請報名（網上登記）",
+          "label": "中一入學簡介會網上報名（11月2日至20日）",
           "source_text": "Registration Period: 2 November 2026 (9:00 a.m.) – 20 November 2026; Register online via www.ywgs.edu.hk",
           "evidence_url": "https://www.ywgs.edu.hk/s1-admission",
           "confidence": "high",
@@ -18811,7 +18859,7 @@
       "banding_tier": "Band 1",
       "events": [
         {
-          "type": "application_open",
+          "type": "notice",
           "date": "2025-11-24",
           "date_end": null,
           "label": "Online registration for S.1 Admission Information Day opens",
@@ -19697,36 +19745,36 @@
       "events": [
         {
           "type": "info_day",
-          "date": "2026-06-29",
-          "date_end": null,
+          "date": "2026-07-08",
+          "date_end": "2026-07-09",
           "label": "Secondary School Life Tasting for Affiliated Primary 5 Students",
           "academic_year": "2026-27",
-          "source_text": "29/06/2026\\n\\n2026 SECONDARY SCHOOL LIFE TASTING FOR AFFILIATED PRIMARY 5 STUDENTS",
-          "evidence_url": "https://www.fk1ss.edu.hk/en/latest_new/2026-2027%E5%B9%B4%E5%BA%A6-%E4%B8%AD%E4%B8%80%E7%B4%9A%E6%8F%92%E7%8F%AD%E7%94%9F%E6%8B%9B%E7%94%9F%E5%85%AC%E5%91%8A",
+          "source_text": "Date: 8– 9 July (Wednesday – Thursday)",
+          "evidence_url": "https://www.fk1ss.edu.hk/en/latest_new/2026-secondary-school-life-tasting-affiliated-primary-5-students",
           "confidence": "verified",
           "event_id": "88-2026_27-info_day-001",
           "extracted_at": "2026-07-18T20:33:26"
         },
         {
           "type": "application_deadline",
-          "date": "2026-07-02",
+          "date": "2026-07-09",
           "date_end": null,
           "label": "2026-2027年度 中一級插班生招生公告",
           "academic_year": "2026-27",
-          "source_text": "02/07/2026\\n\\n2026-2027年度 中一級插班生招生公告",
-          "evidence_url": "https://www.fk1ss.edu.hk/en/latest_new/2026-2027%E5%B9%B4%E5%BA%A6-%E4%B8%AD%E4%B8%80%E7%B4%9A%E6%8F%92%E7%8F%AD%E7%94%9F%E6%8B%9B%E7%94%9F%E5%85%AC%E5%91%8A",
+          "source_text": "請於 7/7/2026 至 9/7/2026",
+          "evidence_url": "https://www.fk1ss.edu.hk/sites/default/files/files/feng_xi_di_yi_zhong_xue_2026_kou_men_ding_gao_.pdf",
           "confidence": "single_source",
           "event_id": "88-2026_27-application_deadline-001",
           "extracted_at": "2026-07-18T20:33:26"
         },
         {
           "type": "application_open",
-          "date": "2026-07-02",
-          "date_end": null,
+          "date": "2026-07-07",
+          "date_end": "2026-07-09",
           "label": "2026-2027年度 中一級插班生招生公告",
           "academic_year": "2026-27",
-          "source_text": "02/07/2026\\n\\n2026-2027年度 中一級插班生招生公告",
-          "evidence_url": "https://www.fk1ss.edu.hk/en/latest_new/2026-2027%E5%B9%B4%E5%BA%A6-%E4%B8%AD%E4%B8%80%E7%B4%9A%E6%8F%92%E7%8F%AD%E7%94%9F%E6%8B%9B%E7%94%9F%E5%85%AC%E5%91%8A",
+          "source_text": "請於 7/7/2026 至 9/7/2026",
+          "evidence_url": "https://www.fk1ss.edu.hk/sites/default/files/files/feng_xi_di_yi_zhong_xue_2026_kou_men_ding_gao_.pdf",
           "confidence": "verified",
           "event_id": "88-2026_27-application_open-001",
           "extracted_at": "2026-07-18T20:33:26"
@@ -21461,7 +21509,7 @@
       "name": "馬鞍山聖若瑟中學",
       "events": [
         {
-          "type": "application_open",
+          "type": "notice",
           "date": "2025-10-13",
           "date_end": null,
           "label": "升中策略家長講座報名開始",
@@ -21497,7 +21545,7 @@
           "extracted_at": "2026-07-18T20:33:26"
         },
         {
-          "type": "application_open",
+          "type": "notice",
           "date": "2026-10-20",
           "date_end": null,
           "label": "升中策略家長講座報名開放（09:00）",
@@ -21869,10 +21917,10 @@
           "extracted_at": "2026-07-18T20:33:26"
         },
         {
-          "type": "application_deadline",
+          "type": "notice",
           "date": "2026-11-27",
           "date_end": null,
-          "label": "截止報名日期",
+          "label": "升中資訊日報名截止",
           "academic_year": "2027-28",
           "source_text": "截止報名日期：2026年11月27日（星期五）",
           "evidence_url": "https://www.sfxs.edu.hk/tc/%E5%8D%87%E4%B8%AD%E8%B3%87%E8%A8%8A%E6%97%A5",
@@ -21965,22 +22013,22 @@
       "name": "聖公會白約翰會督中學",
       "events": [
         {
-          "type": "application_deadline",
-          "date": "2026-06-12",
-          "date_end": null,
+          "type": "registration",
+          "date": "2026-07-09",
+          "date_end": "2026-07-10",
           "label": "Arrangement for S.1 Registration (2026-2027)",
           "academic_year": "2026-27",
-          "source_text": "2026-06-12\nArrangement for S.1 Registration (2026-2027)",
+          "source_text": "Arrangement for S.1 Registration (2026-2027) / Date : 09 July (Thursday) and 10 July 2026 (Friday)",
           "evidence_url": "https://www.skhbbss.edu.hk/Content/08_others/01_what_is_new/index.aspx?ct=latestNews&styleId=1&ripbId=2",
           "confidence": "single_source",
           "event_id": "280-2026_27-application_deadline-001",
           "extracted_at": "2026-07-18T20:33:26"
         },
         {
-          "type": "application_open",
+          "type": "notice",
           "date": "2026-06-12",
           "date_end": null,
-          "label": "Application for Secondary 1 Place (2026-2027)",
+          "label": "公告發佈：Application for Secondary 1 Place (2026-2027)",
           "academic_year": "2026-27",
           "source_text": "2026-06-12\nApplication for Secondary 1 Place (2026-2027)",
           "evidence_url": "https://www.skhbbss.edu.hk/Content/08_others/01_what_is_new/index.aspx?ct=latestNews&styleId=1&ripbId=2",
@@ -22085,7 +22133,7 @@
           "extracted_at": "2026-07-25T19:34:00"
         },
         {
-          "type": "application_open",
+          "type": "registration",
           "date": "2026-07-09",
           "date_end": null,
           "label": "S1 Admission Registration (Discretionary Places Allocation)",
@@ -22097,7 +22145,7 @@
           "extracted_at": "2026-10-25T21:03:02"
         },
         {
-          "type": "application_deadline",
+          "type": "registration",
           "date": "2026-07-10",
           "date_end": null,
           "label": "S1 Admission Registration (Discretionary Places Allocation)",
@@ -23003,7 +23051,7 @@
           "extracted_at": "2026-07-18T20:33:26"
         },
         {
-          "type": "application_deadline",
+          "type": "notice",
           "date": "2026-07-20",
           "date_end": null,
           "label": "遞交中一課外活動選擇表、多元智能記錄表及校隊健康聲明",
@@ -23027,10 +23075,10 @@
           "extracted_at": "2026-07-18T20:33:26"
         },
         {
-          "type": "application_open",
+          "type": "notice",
           "date": "2026-10-21",
           "date_end": null,
-          "label": "網上報名開始",
+          "label": "升中簡介會網上報名開始",
           "academic_year": "2027-28",
           "source_text": "2026-10-21 - [宣道中學升中簡介會將於11月28日 (周六) 舉行，網上報名現已開始](https://www.cactm.edu.hk/~home/index/signup/BriefingSession_2026.pdf)",
           "evidence_url": "https://cactm.edu.hk/",
@@ -23135,7 +23183,7 @@
       "name": "中華基督教會基朗中學",
       "events": [
         {
-          "type": "application_deadline",
+          "type": "notice",
           "date": "2025-11-23",
           "date_end": null,
           "label": "Registration Deadline for Campus Tour and School Admission Briefing 2025",
@@ -23207,7 +23255,7 @@
           "extracted_at": "2026-07-25T19:34:00"
         },
         {
-          "type": "application_deadline",
+          "type": "notice",
           "date": "2026-11-22",
           "date_end": null,
           "label": "Registration Deadline for Campus Tour and School Admission Briefing 2026",
@@ -23609,10 +23657,10 @@
           "extracted_at": "2026-07-25T13:00:00"
         },
         {
-          "type": "application_deadline",
+          "type": "notice",
           "date": "2026-11-27",
           "date_end": null,
-          "label": "校網報名截止（Owner 目視海報確認）",
+          "label": "升中模擬面試工作坊報名截止（Owner 目視海報確認）",
           "academic_year": "2027-28",
           "source_text": "Owner 抽查海報：「11月27日前（報名截止日期）校網報名」；海報括號星期有誤，只取日期",
           "evidence_url": "https://www.ccpass.edu.hk/img/pop261002.jpg",
@@ -23684,10 +23732,10 @@
       "name": "觀塘官立中學",
       "events": [
         {
-          "type": "info_day",
+          "type": "notice",
           "date": "2026-07-14",
           "date_end": null,
-          "label": "中一新生家長簡介會",
+          "label": "公告發佈：中一新生家長簡介會",
           "academic_year": "2026-27",
           "source_text": "2026-07-14\n\n中一新生家長簡介會資訊",
           "evidence_url": "https://www.ktgss.edu.hk/Content/08_others/01_what_is_new/index.aspx?ct=latestNews&styleId=1&newsType=generalAnouncement#news529",
@@ -23816,10 +23864,10 @@
       "name": "基督教香港信義會信義中學",
       "events": [
         {
-          "type": "info_day",
+          "type": "notice",
           "date": "2025-11-03",
           "date_end": null,
-          "label": "2025 信義開放日「未來教室@信義」暨中一入學簡介會",
+          "label": "公告發佈：2025 信義開放日「未來教室@信義」暨中一入學簡介會",
           "academic_year": "2026-27",
           "source_text": "03/11/2025\\n\\n2025 信義開放日「未來教室@信義」暨中一入學簡介會",
           "evidence_url": "https://www.lss.edu.hk/tc/latest_new/2025-%E4%BF%A1%E7%BE%A9%E9%96%8B%E6%94%BE%E6%97%A5%E3%80%8C%E6%9C%AA%E4%BE%86%E6%95%99%E5%AE%A4%E4%BF%A1%E7%BE%A9%E3%80%8D%E6%9A%A8%E4%B8%AD%E4%B8%80%E5%85%A5%E5%AD%B8%E7%B0%A1%E4%BB%8B%E6%9C%83",
@@ -23828,13 +23876,13 @@
           "extracted_at": "2026-07-18T20:33:26"
         },
         {
-          "type": "application_open",
-          "date": "2026-06-11",
-          "date_end": null,
-          "label": "2026-27年度中一新生註冊及插班生申請",
+          "type": "registration",
+          "date": "2026-07-09",
+          "date_end": "2026-07-10",
+          "label": "2026-27年度中一新生註冊",
           "academic_year": "2026-27",
-          "source_text": "11/06/2026\\n\\n2026-27年度中一新生註冊及插班生申請",
-          "evidence_url": "https://www.lss.edu.hk/tc/latest_new/2025-%E4%BF%A1%E7%BE%A9%E9%96%8B%E6%94%BE%E6%97%A5%E3%80%8C%E6%9C%AA%E4%BE%86%E6%95%99%E5%AE%A4%E4%BF%A1%E7%BE%A9%E3%80%8D%E6%9A%A8%E4%B8%AD%E4%B8%80%E5%85%A5%E5%AD%B8%E7%B0%A1%E4%BB%8B%E6%9C%83",
+          "source_text": "註冊日期：2026 年 7 月 9 日（四）及 7 月 10 日（五）",
+          "evidence_url": "https://www.lss.edu.hk/sites/default/files/files/2026-27nian_du_zhong_yi_xin_sheng_zhu_ce_ji_cha_ban_sheng_shen_qing_.pdf",
           "confidence": "verified",
           "event_id": "138-2026_27-application_open-001",
           "extracted_at": "2026-07-18T20:33:26"
@@ -25217,10 +25265,10 @@
       "name": "元朗公立中學",
       "events": [
         {
-          "type": "application_open",
+          "type": "notice",
           "date": "2025-12-03",
           "date_end": null,
-          "label": "S1 Discretionary Places (For Admission to S.1 in September 2026)",
+          "label": "公告發佈：S1 Discretionary Places (For Admission to S.1 in September 2026)",
           "academic_year": "2026-27",
           "source_text": "03/12/2025\\n\\nS1 Discretionary Places (For Admission to S.1 in September 2026)",
           "evidence_url": "https://www.ylpss.edu.hk/en#",
@@ -25241,10 +25289,10 @@
           "extracted_at": "2026-07-25T19:34:00"
         },
         {
-          "type": "application_open",
+          "type": "notice",
           "date": "2026-02-13",
           "date_end": null,
-          "label": "2026/2027學年中一自行分配學位 (2026年9月入讀中一)",
+          "label": "公告發佈：2026/2027學年中一自行分配學位 (2026年9月入讀中一)",
           "academic_year": "2026-27",
           "source_text": "13/02/2026\\n\\n2026/2027學年中一自行分配學位 (2026年9月入讀中一)",
           "evidence_url": "https://www.ylpss.edu.hk/en#",
@@ -25253,10 +25301,10 @@
           "extracted_at": "2026-07-18T20:33:26"
         },
         {
-          "type": "info_day",
+          "type": "notice",
           "date": "2026-03-10",
           "date_end": null,
-          "label": "80th Anniversary Open Day",
+          "label": "公告發佈：80th Anniversary Open Day",
           "academic_year": "2026-27",
           "source_text": "10/03/2026\\n\\n80th Anniversary Open Day",
           "evidence_url": "https://www.ylpss.edu.hk/en#",
@@ -25265,10 +25313,10 @@
           "extracted_at": "2026-07-18T20:33:26"
         },
         {
-          "type": "application_open",
+          "type": "notice",
           "date": "2026-03-31",
           "date_end": null,
-          "label": "2026/2027學年中一自行分配學位 (2026年9月入讀中一)",
+          "label": "公告發佈：2026/2027學年中一自行分配學位 (2026年9月入讀中一)",
           "academic_year": "2026-27",
           "source_text": "31/03/2026\\n\\n2026/2027學年中一自行分配學位 (2026年9月入讀中一)",
           "evidence_url": "https://www.ylpss.edu.hk/en#",
@@ -25311,6 +25359,18 @@
           "confidence": "high",
           "event_id": "423-2027_28-application_deadline-001",
           "extracted_at": "2026-10-25T21:26:15"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-05",
+          "date_end": null,
+          "label": "升中資訊日（兩場內容相同：10:15–11:30、14:00–15:15）",
+          "academic_year": "2027-28",
+          "source_text": "the Information Day for S1 Admission 2026 will be held on 5.12.2026 (Saturday)",
+          "evidence_url": "https://www.ylpss.edu.hk/en",
+          "confidence": "high",
+          "event_id": "423-2027_28-info_day-001",
+          "extracted_at": "2026-11-29T14:58:43"
         }
       ],
       "banding_tier": "Band 2"
@@ -30763,7 +30823,7 @@
           "extracted_at": "2026-10-15T11:45:00"
         },
         {
-          "type": "application_open",
+          "type": "notice",
           "date": "2026-11-02",
           "date_end": null,
           "label": "升中資訊講座報名開始（額滿即止）",
@@ -31306,7 +31366,7 @@
       "banding_tier": "Band 3",
       "events": [
         {
-          "type": "application_deadline",
+          "type": "notice",
           "date": "2026-11-20",
           "date_end": null,
           "label": "Registration deadline for Info Day activities",
