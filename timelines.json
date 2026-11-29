@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-11-29T10:27:24Z",
+  "updated_at": "2026-11-29T11:35:04Z",
   "data_years": [
     "2023-24",
     "2024-25",
@@ -528,6 +528,42 @@
           "confidence": "medium",
           "event_id": "27-2027_28-info_day-001",
           "extracted_at": "2026-09-08T22:30:00"
+        },
+        {
+          "type": "application_open",
+          "date": "2027-01-04",
+          "date_end": "2027-01-18",
+          "label": "中一自行分配學位申請期",
+          "academic_year": "2027-28",
+          "source_text": "4.1.2027 – 18.1.2027",
+          "evidence_url": "https://www.bps.hk/admission",
+          "confidence": "high",
+          "event_id": "27-2027_28-application_open-001",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "interview",
+          "date": "2027-03-13",
+          "date_end": null,
+          "label": "中一自行分配學位面試",
+          "academic_year": "2027-28",
+          "source_text": "13.3.2027",
+          "evidence_url": "https://www.bps.hk/admission",
+          "confidence": "high",
+          "event_id": "27-2027_28-interview-001",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "result",
+          "date": "2027-03-31",
+          "date_end": null,
+          "label": "中一自行分配學位正取結果通知",
+          "academic_year": "2027-28",
+          "source_text": "31.3.2027",
+          "evidence_url": "https://www.bps.hk/admission",
+          "confidence": "high",
+          "event_id": "27-2027_28-result-001",
+          "extracted_at": "2026-11-29T11:12:45"
         }
       ]
     },
@@ -1359,8 +1395,7 @@
           "event_id": "121-2027_28-info_day-001",
           "extracted_at": "2026-09-07T12:00:00"
         }
-      ],
-      "self_healing_active": true
+      ]
     },
     "125": {
       "name": "華仁書院（九龍）",
@@ -2828,8 +2863,7 @@
           "event_id": "205-2027_28-info_day-001",
           "extracted_at": "2026-09-08T22:30:00"
         }
-      ],
-      "self_healing_active": true
+      ]
     },
     "211": {
       "name": "瑪利曼中學",
@@ -7185,6 +7219,42 @@
           "confidence": "high",
           "event_id": "68-2027_28-info_day-001",
           "extracted_at": "2026-10-25T11:33:45"
+        },
+        {
+          "type": "application_open",
+          "date": "2027-01-04",
+          "date_end": "2027-01-18",
+          "label": "中一自行分配學位申請期",
+          "academic_year": "2027-28",
+          "source_text": "申請人須於2027年1月4日至1月18日",
+          "evidence_url": "https://www.twghlkss.edu.hk/zh/admission/s-1-discretionary-places-allocation/",
+          "confidence": "high",
+          "event_id": "68-2027_28-application_open-001",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "interview",
+          "date": "2027-03-13",
+          "date_end": null,
+          "label": "中一自行分配學位面試",
+          "academic_year": "2027-28",
+          "source_text": "面試日期為2027年3月13日",
+          "evidence_url": "https://www.twghlkss.edu.hk/zh/admission/s-1-discretionary-places-allocation/",
+          "confidence": "high",
+          "event_id": "68-2027_28-interview-001",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "result",
+          "date": "2027-03-31",
+          "date_end": null,
+          "label": "中一自行分配學位正取結果通知",
+          "academic_year": "2027-28",
+          "source_text": "本校會於2027年3月31日致電及發信通知正取學生",
+          "evidence_url": "https://www.twghlkss.edu.hk/zh/admission/s-1-discretionary-places-allocation/",
+          "confidence": "high",
+          "event_id": "68-2027_28-result-001",
+          "extracted_at": "2026-11-29T11:12:45"
         }
       ]
     },
@@ -7684,6 +7754,42 @@
           "confidence": "high",
           "event_id": "145-2027_28-info_day-001",
           "extracted_at": "2026-10-26T14:00:00"
+        },
+        {
+          "type": "application_open",
+          "date": "2027-01-04",
+          "date_end": "2027-01-18",
+          "label": "中一自行分配學位申請期",
+          "academic_year": "2027-28",
+          "source_text": "2027 年 1 月 4 日（星期一）至 1 月 18 日（星期一）",
+          "evidence_url": "https://www.cpu.edu.hk/uploads/files/2027%20SSPA%20%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5.pdf",
+          "confidence": "high",
+          "event_id": "145-2027_28-application_open-001",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "interview",
+          "date": "2027-03-06",
+          "date_end": null,
+          "label": "中一自行分配學位面試",
+          "academic_year": "2027-28",
+          "source_text": "面試於 2027 年 3 月 6 日（星期六）",
+          "evidence_url": "https://www.cpu.edu.hk/uploads/files/2027%20SSPA%20%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5.pdf",
+          "confidence": "high",
+          "event_id": "145-2027_28-interview-001",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "result",
+          "date": "2027-03-31",
+          "date_end": null,
+          "label": "中一自行分配學位正取結果通知",
+          "academic_year": "2027-28",
+          "source_text": "本校將於 2027 年 3 月 31 日以電話及信件通知",
+          "evidence_url": "https://www.cpu.edu.hk/uploads/files/2027%20SSPA%20%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5.pdf",
+          "confidence": "high",
+          "event_id": "145-2027_28-result-001",
+          "extracted_at": "2026-11-29T11:12:45"
         }
       ],
       "self_healing_active": false
@@ -8137,8 +8243,7 @@
           "event_id": "172-2027_28-info_day-001",
           "extracted_at": "2026-10-26T11:30:00"
         }
-      ],
-      "self_healing_active": true
+      ]
     },
     "210": {
       "name": "馬錦明慈善基金馬可賓紀念中學",
@@ -8432,6 +8537,42 @@
           "confidence": "medium",
           "event_id": "269-2027_28-info_day-001",
           "extracted_at": "2026-09-08T22:30:00"
+        },
+        {
+          "type": "application_open",
+          "date": "2027-01-04",
+          "date_end": "2027-01-18",
+          "label": "中一自行分配學位申請期",
+          "academic_year": "2027-28",
+          "source_text": "申請日期為 2027 年 1 月 4 日(星期一)至 1 月 18 日(星期一)",
+          "evidence_url": "https://www.sgss.edu.hk/sites/default/files/files/fillable_s1_dp_application_form_for_2027_28.pdf",
+          "confidence": "high",
+          "event_id": "269-2027_28-application_open-001",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "interview",
+          "date": "2027-02-20",
+          "date_end": null,
+          "label": "中一自行分配學位面試",
+          "academic_year": "2027-28",
+          "source_text": "第一輪面試將於 2027 年 2 月 20 日(星期六)進行",
+          "evidence_url": "https://www.sgss.edu.hk/sites/default/files/files/fillable_s1_dp_application_form_for_2027_28.pdf",
+          "confidence": "high",
+          "event_id": "269-2027_28-interview-001",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "result",
+          "date": "2027-03-31",
+          "date_end": null,
+          "label": "中一自行分配學位正取結果通知",
+          "academic_year": "2027-28",
+          "source_text": "本校將於 2027 年 3 月 31 日(星期三)",
+          "evidence_url": "https://www.sgss.edu.hk/sites/default/files/files/fillable_s1_dp_application_form_for_2027_28.pdf",
+          "confidence": "high",
+          "event_id": "269-2027_28-result-001",
+          "extracted_at": "2026-11-29T11:12:45"
         }
       ],
       "self_healing_active": false
@@ -9887,6 +10028,42 @@
           "confidence": "high",
           "event_id": "82-2027_28-info_day-001",
           "extracted_at": "2026-10-09T21:50:00"
+        },
+        {
+          "type": "application_open",
+          "date": "2027-01-04",
+          "date_end": "2027-01-18",
+          "label": "中一自行分配學位申請期",
+          "academic_year": "2027-28",
+          "source_text": "日期：2027 年 1 月 4 日 至 2027 年 1 月 18 日",
+          "evidence_url": "https://www.valtorta.edu.hk/CustomPage/83/%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5_2027-2028.pdf",
+          "confidence": "high",
+          "event_id": "82-2027_28-application_open-001",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "interview",
+          "date": "2027-03-06",
+          "date_end": null,
+          "label": "中一自行分配學位面試",
+          "academic_year": "2027-28",
+          "source_text": "日期：2027 年 3 月 6 日（星期六）",
+          "evidence_url": "https://www.valtorta.edu.hk/CustomPage/83/%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5_2027-2028.pdf",
+          "confidence": "high",
+          "event_id": "82-2027_28-interview-001",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "result",
+          "date": "2027-03-31",
+          "date_end": null,
+          "label": "中一自行分配學位正取結果通知",
+          "academic_year": "2027-28",
+          "source_text": "日期：2027 年 3 月 31 日 （星期三）",
+          "evidence_url": "https://www.valtorta.edu.hk/CustomPage/83/%E4%B8%AD%E4%B8%80%E8%87%AA%E8%A1%8C%E5%88%86%E9%85%8D%E5%AD%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5_2027-2028.pdf",
+          "confidence": "high",
+          "event_id": "82-2027_28-result-001",
+          "extracted_at": "2026-11-29T11:12:45"
         }
       ]
     },
@@ -10792,6 +10969,42 @@
           "confidence": "high",
           "event_id": "399-2027_28-info_day-001",
           "extracted_at": "2026-09-11T18:00:00"
+        },
+        {
+          "type": "application_open",
+          "date": "2026-10-10",
+          "date_end": "2026-10-22",
+          "label": "中一入學網上申請期",
+          "academic_year": "2027-28",
+          "source_text": "From noon, 10 th October, 2026 (Saturday) to 22 nd October, 2026 (Thursday)",
+          "evidence_url": "https://www.hys.edu.hk/en/admission/",
+          "confidence": "high",
+          "event_id": "399-2027_28-application_open-001",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "application_deadline",
+          "date": "2026-10-24",
+          "date_end": null,
+          "label": "中一申請親身遞交文件及繳費截止（中午前）",
+          "academic_year": "2027-28",
+          "source_text": "on or before noon, 24 th October, 2026 (Saturday)",
+          "evidence_url": "https://www.hys.edu.hk/en/admission/",
+          "confidence": "high",
+          "event_id": "399-2027_28-application_deadline-001",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "interview",
+          "date": "2026-11-14",
+          "date_end": null,
+          "label": "中一首輪面試",
+          "academic_year": "2027-28",
+          "source_text": "First Interview Date 14 th November, 2026 (Saturday)",
+          "evidence_url": "https://www.hys.edu.hk/en/admission/",
+          "confidence": "high",
+          "event_id": "399-2027_28-interview-001",
+          "extracted_at": "2026-11-29T11:12:45"
         }
       ]
     },
@@ -13397,6 +13610,78 @@
           "confidence": "high",
           "event_id": "141-2027_28-info_day-002",
           "extracted_at": "2026-10-26T14:00:00"
+        },
+        {
+          "type": "application_open",
+          "date": "2026-10-05",
+          "date_end": "2026-10-19",
+          "label": "中一入學申請期（第一階段）",
+          "academic_year": "2027-28",
+          "source_text": "5/10/2026 (Mon) - 19/10/2026 (Mon)",
+          "evidence_url": "https://www.stcc.edu.hk/en/2027-2028-s1-admission",
+          "confidence": "high",
+          "event_id": "141-2027_28-application_open-001",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "interview",
+          "date": "2026-11-14",
+          "date_end": null,
+          "label": "中一入學面試（第一階段，獲甄選者）",
+          "academic_year": "2027-28",
+          "source_text": "14/11/2026 (Sat)",
+          "evidence_url": "https://www.stcc.edu.hk/en/2027-2028-s1-admission",
+          "confidence": "high",
+          "event_id": "141-2027_28-interview-001",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "application_open",
+          "date": "2026-11-09",
+          "date_end": "2026-11-24",
+          "label": "中一入學申請期（第二階段）",
+          "academic_year": "2027-28",
+          "source_text": "9/11/2026 (Mon) - 24/11/2026 (Tue)",
+          "evidence_url": "https://www.stcc.edu.hk/en/2027-2028-s1-admission",
+          "confidence": "high",
+          "event_id": "141-2027_28-application_open-002",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "interview",
+          "date": "2026-12-12",
+          "date_end": null,
+          "label": "中一入學面試（第二階段，獲甄選者）",
+          "academic_year": "2027-28",
+          "source_text": "12/12/2026 (Sat)",
+          "evidence_url": "https://www.stcc.edu.hk/en/2027-2028-s1-admission",
+          "confidence": "high",
+          "event_id": "141-2027_28-interview-002",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "application_open",
+          "date": "2026-12-07",
+          "date_end": "2026-12-20",
+          "label": "中一入學申請期（第三階段）",
+          "academic_year": "2027-28",
+          "source_text": "7/12/2026 (Mon) - 20/12/2026 (Sun)",
+          "evidence_url": "https://www.stcc.edu.hk/en/2027-2028-s1-admission",
+          "confidence": "high",
+          "event_id": "141-2027_28-application_open-003",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "interview",
+          "date": "2027-01-23",
+          "date_end": null,
+          "label": "中一入學面試（第三階段，獲甄選者）",
+          "academic_year": "2027-28",
+          "source_text": "23/1/2027 (Sat)",
+          "evidence_url": "https://www.stcc.edu.hk/en/2027-2028-s1-admission",
+          "confidence": "high",
+          "event_id": "141-2027_28-interview-003",
+          "extracted_at": "2026-11-29T11:12:45"
         }
       ]
     },
@@ -16033,6 +16318,30 @@
           "confidence": "medium",
           "event_id": "324-2027_28-info_day-001",
           "extracted_at": "2026-09-24T22:00:00"
+        },
+        {
+          "type": "application_open",
+          "date": "2027-01-04",
+          "date_end": "2027-01-18",
+          "label": "中一自行分配學位申請期",
+          "academic_year": "2027-28",
+          "source_text": "派表及交表日期：2027年1月4日（星期一）至1月18日（星期一）",
+          "evidence_url": "https://www.lkkc.edu.hk/s1-admission-application/",
+          "confidence": "high",
+          "event_id": "324-2027_28-application_open-001",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "result",
+          "date": "2027-03-31",
+          "date_end": null,
+          "label": "中一自行分配學位正取結果通知",
+          "academic_year": "2027-28",
+          "source_text": "本校將於2027年3月31日以郵寄及電話方式通知",
+          "evidence_url": "https://www.lkkc.edu.hk/s1-admission-application/",
+          "confidence": "high",
+          "event_id": "324-2027_28-result-001",
+          "extracted_at": "2026-11-29T11:12:45"
         }
       ],
       "self_healing_active": false
@@ -23059,7 +23368,6 @@
           "extracted_at": "2026-09-08T18:30:00"
         }
       ],
-      "self_healing_active": true,
       "banding_tier": "Band 2"
     },
     "25": {
@@ -23535,6 +23843,54 @@
           "confidence": "high",
           "event_id": "147-2027_28-info_day-001",
           "extracted_at": "2026-10-09T21:50:00"
+        },
+        {
+          "type": "application_open",
+          "date": "2027-01-04",
+          "date_end": "2027-01-18",
+          "label": "中一自行分配學位申請期",
+          "academic_year": "2027-28",
+          "source_text": "申請日期為2027年1月4日至1月18日",
+          "evidence_url": "https://www.cbtmss.edu.hk/page/652/?mid=9&m=5144483866992&s=7285196116840",
+          "confidence": "high",
+          "event_id": "147-2027_28-application_open-001",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "interview",
+          "date": "2027-03-06",
+          "date_end": null,
+          "label": "中一自行分配學位面試",
+          "academic_year": "2027-28",
+          "source_text": "2027 年 3 月6 日及13日 (星期六)",
+          "evidence_url": "https://www.cbtmss.edu.hk/page/652/?mid=9&m=5144483866992&s=7285196116840",
+          "confidence": "high",
+          "event_id": "147-2027_28-interview-001",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "result",
+          "date": "2027-03-31",
+          "date_end": null,
+          "label": "中一自行分配學位正取結果通知",
+          "academic_year": "2027-28",
+          "source_text": "本校將會於2027年3月31日通知正取學生家長",
+          "evidence_url": "https://www.cbtmss.edu.hk/page/652/?mid=9&m=5144483866992&s=7285196116840",
+          "confidence": "high",
+          "event_id": "147-2027_28-result-001",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "interview",
+          "date": "2027-03-13",
+          "date_end": null,
+          "label": "中一自行分配學位面試",
+          "academic_year": "2027-28",
+          "source_text": "2027 年 3 月6 日及13日 (星期六)",
+          "evidence_url": "https://www.cbtmss.edu.hk/page/652/?mid=9&m=5144483866992&s=7285196116840",
+          "confidence": "high",
+          "event_id": "147-2027_28-interview-002",
+          "extracted_at": "2026-11-29T11:12:45"
         }
       ],
       "banding_tier": "Band 2"
@@ -23643,6 +23999,42 @@
           "confidence": "high",
           "event_id": "185-2027_28-info_day-001",
           "extracted_at": "2026-10-25T20:47:04"
+        },
+        {
+          "type": "application_open",
+          "date": "2027-01-04",
+          "date_end": "2027-01-18",
+          "label": "中一自行分配學位申請期",
+          "academic_year": "2027-28",
+          "source_text": "交表日期：2027年1月4日（星期一）至2027年1月18日（星期一）",
+          "evidence_url": "https://lstyoungkhl.edu.hk/sites/default/files/27-28_zhong_yi_zi_xing_fen_pei_xue_wei_shen_qing_xu_zhi_.pdf",
+          "confidence": "high",
+          "event_id": "185-2027_28-application_open-001",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "interview",
+          "date": "2027-03-06",
+          "date_end": null,
+          "label": "中一自行分配學位面試",
+          "academic_year": "2027-28",
+          "source_text": "面試日期謹訂於2027年3月6日(星期六)",
+          "evidence_url": "https://lstyoungkhl.edu.hk/sites/default/files/27-28_zhong_yi_zi_xing_fen_pei_xue_wei_shen_qing_xu_zhi_.pdf",
+          "confidence": "high",
+          "event_id": "185-2027_28-interview-001",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "result",
+          "date": "2027-03-31",
+          "date_end": null,
+          "label": "中一自行分配學位正取結果通知",
+          "academic_year": "2027-28",
+          "source_text": "本校將於2027年3月31日當天透過書面及電話",
+          "evidence_url": "https://www.lstyoungkhl.edu.hk/%E5%A0%B1%E8%AE%80%E4%B8%AD%E4%B8%80%E7%B4%9A",
+          "confidence": "high",
+          "event_id": "185-2027_28-result-001",
+          "extracted_at": "2026-11-29T11:12:45"
         }
       ],
       "banding_tier": "Band 2"
@@ -24888,6 +25280,42 @@
           "confidence": "high",
           "event_id": "446-2027_28-info_day-001",
           "extracted_at": "2026-10-27T05:02:48"
+        },
+        {
+          "type": "application_open",
+          "date": "2027-01-04",
+          "date_end": "2027-01-18",
+          "label": "中一自行分配學位申請期",
+          "academic_year": "2027-28",
+          "source_text": "2027年1月4日至1月18日",
+          "evidence_url": "https://www.keichi.edu.hk/CustomPage/6/Notes2026.pdf",
+          "confidence": "high",
+          "event_id": "446-2027_28-application_open-001",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "interview",
+          "date": "2027-03-13",
+          "date_end": null,
+          "label": "中一自行分配學位面試",
+          "academic_year": "2027-28",
+          "source_text": "面試日期為2027年3月13日(星期六)",
+          "evidence_url": "https://www.keichi.edu.hk/CustomPage/6/Notes2026.pdf",
+          "confidence": "high",
+          "event_id": "446-2027_28-interview-001",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "result",
+          "date": "2027-03-31",
+          "date_end": null,
+          "label": "中一自行分配學位正取結果通知",
+          "academic_year": "2027-28",
+          "source_text": "本校將於2027年3月31日透過書面及電話",
+          "evidence_url": "https://www.keichi.edu.hk/CustomPage/6/Notes2026.pdf",
+          "confidence": "high",
+          "event_id": "446-2027_28-result-001",
+          "extracted_at": "2026-11-29T11:12:45"
         }
       ],
       "banding_tier": "Band 2"
@@ -29860,6 +30288,30 @@
           "confidence": "high",
           "event_id": "170-2027_28-interview-001",
           "extracted_at": "2026-11-29T07:41:16"
+        },
+        {
+          "type": "application_open",
+          "date": "2027-01-04",
+          "date_end": "2027-01-18",
+          "label": "中一自行分配學位申請期",
+          "academic_year": "2027-28",
+          "source_text": "報名日期：2027年1月4日至1月18日",
+          "evidence_url": "https://www.hodao.edu.hk/upload/2026/11/83fb8a98d9501f09dd5a88c23b976117.pdf",
+          "confidence": "high",
+          "event_id": "170-2027_28-application_open-001",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "result",
+          "date": "2027-03-31",
+          "date_end": null,
+          "label": "中一自行分配學位正取結果通知",
+          "academic_year": "2027-28",
+          "source_text": "本校於 2027 年 3 月 31 日透過書面及電話通知",
+          "evidence_url": "https://www.hodao.edu.hk/upload/2026/11/83fb8a98d9501f09dd5a88c23b976117.pdf",
+          "confidence": "high",
+          "event_id": "170-2027_28-result-001",
+          "extracted_at": "2026-11-29T11:12:45"
         }
       ],
       "banding_tier": "Band 3"
@@ -30509,6 +30961,18 @@
           "confidence": "medium",
           "event_id": "150-2027_28-info_day-001",
           "extracted_at": "2026-09-29T14:00:00"
+        },
+        {
+          "type": "application_open",
+          "date": "2027-01-04",
+          "date_end": "2027-01-18",
+          "label": "中一自行分配學位申請期",
+          "academic_year": "2027-28",
+          "source_text": "申請日期：2027年1月4日 (五) 至2027年1月18日 (五)",
+          "evidence_url": "https://www.ptcc.edu.hk/zh_tw/site/view?name=S1+Admission",
+          "confidence": "high",
+          "event_id": "150-2027_28-application_open-001",
+          "extracted_at": "2026-11-29T11:12:45"
         }
       ]
     },
@@ -30595,6 +31059,42 @@
           "confidence": "high",
           "event_id": "350-2027_28-info_day-001",
           "extracted_at": "2026-10-27T05:02:48"
+        },
+        {
+          "type": "application_open",
+          "date": "2027-01-04",
+          "date_end": "2027-01-18",
+          "label": "中一自行分配學位申請期",
+          "academic_year": "2027-28",
+          "source_text": "申請日期：2027 年 1 月 4 日至 1 月 18 日",
+          "evidence_url": "https://www.cckln.edu.hk/en/res/Others/S1%20DP_2027-2028%20%28Jan%202027%29_note.pdf",
+          "confidence": "high",
+          "event_id": "350-2027_28-application_open-001",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "interview",
+          "date": "2027-03-06",
+          "date_end": null,
+          "label": "中一自行分配學位面試",
+          "academic_year": "2027-28",
+          "source_text": "面試日期：2027 年 3 月 6 日(星期六)",
+          "evidence_url": "https://www.cckln.edu.hk/en/res/Others/S1%20DP_2027-2028%20%28Jan%202027%29_note.pdf",
+          "confidence": "high",
+          "event_id": "350-2027_28-interview-001",
+          "extracted_at": "2026-11-29T11:12:45"
+        },
+        {
+          "type": "result",
+          "date": "2027-03-31",
+          "date_end": null,
+          "label": "中一自行分配學位正取結果通知",
+          "academic_year": "2027-28",
+          "source_text": "正取學生家長將於 2027 年 3 月 31 日",
+          "evidence_url": "https://www.cckln.edu.hk/en/res/Others/S1%20DP_2027-2028%20%28Jan%202027%29_note.pdf",
+          "confidence": "high",
+          "event_id": "350-2027_28-result-001",
+          "extracted_at": "2026-11-29T11:12:45"
         }
       ]
     },
@@ -30806,6 +31306,30 @@
           "academic_year": "2027-28",
           "extracted_at": "2026-11-15",
           "event_id": "351-2027_28-result-002"
+        },
+        {
+          "type": "interview",
+          "date": "2026-03-07",
+          "date_end": null,
+          "label": "中一自行收生面試",
+          "academic_year": "2026-27",
+          "source_text": "07 Mar 中一自行收生面試",
+          "evidence_url": "https://www.cognitiohk.edu.hk/zh/00_Home/index.php",
+          "confidence": "high",
+          "event_id": "351-2026_27-interview-001",
+          "extracted_at": "2026-11-29T10:56:41"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-03-21",
+          "date_end": null,
+          "label": "小學邀請賽暨資訊及體驗日",
+          "academic_year": "2026-27",
+          "source_text": "21 Mar 小學邀請賽暨資訊及體驗日",
+          "evidence_url": "https://www.cognitiohk.edu.hk/zh/00_Home/index.php",
+          "confidence": "high",
+          "event_id": "351-2026_27-info_day-001",
+          "extracted_at": "2026-11-29T10:56:41"
         }
       ]
     },
