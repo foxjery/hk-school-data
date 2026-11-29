@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-11-29T09:47:21Z",
+  "updated_at": "2026-11-29T10:27:24Z",
   "data_years": [
     "2023-24",
     "2024-25",
@@ -2061,6 +2061,18 @@
           "confidence": "high",
           "event_id": "151-2027_28-interview-001",
           "extracted_at": "2026-10-26T05:24:17"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-05",
+          "date_end": null,
+          "label": "中一資訊日（10:00–14:00；入學講座 12:30–13:30，須網上報名，名額有限）",
+          "academic_year": "2027-28",
+          "source_text": "S1 Information Day 05 DECEMBER 2026 SATURDAY 10:00 – 14:00; ADMISSION TALK 12:30 – 13:30",
+          "evidence_url": "https://www.sfcc.edu.hk/template?series=26&article=695",
+          "confidence": "high",
+          "event_id": "151-2027_28-info_day-001",
+          "extracted_at": "2026-11-29T10:27:24"
         }
       ]
     },
@@ -7905,6 +7917,18 @@
           "confidence": "verified",
           "event_id": "149-2026_27-result-002",
           "extracted_at": "2026-07-25T19:34:00"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-05",
+          "date_end": null,
+          "label": "中一入學簡介會暨主恩教室（兩場內容相同：10:30–11:45／14:30–15:45；須網上報名）",
+          "academic_year": "2027-28",
+          "source_text": "S1 ADMISSIONS SEMINAR CUM CDG CLASSROOMS 中一入學簡介會暨主恩教室 2027-2028 二零二六年十二月五日(星期六)（場次見校網連結的報名表）",
+          "evidence_url": "https://www.cdgfss.edu.hk/attachment/upload/files/Pop-up/2728%20Admissions%20Seminar%20Register.jpg",
+          "confidence": "high",
+          "event_id": "149-2027_28-info_day-001",
+          "extracted_at": "2026-11-29T10:27:24"
         }
       ],
       "self_healing_active": false
