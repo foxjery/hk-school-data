@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-02T00:30:01Z",
+  "updated_at": "2026-12-02T01:17:20Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -3494,24 +3494,24 @@
         },
         {
           "type": "application_open",
-          "date": "2027-01-04",
-          "date_end": "2027-01-18",
-          "label": "中一自行分配學位申請（網上申請後親身遞交文件）",
+          "date": "2026-09-30",
+          "date_end": "2026-10-30",
+          "label": "中一新生報名（網上；獲邀者出席入學評估）",
           "academic_year": "2027-28",
-          "source_text": "a. 於2027年1月4日(星期一)至1月18日(星期一)申請培僑「中一自行分配學位」;",
-          "evidence_url": "https://admission.pkms.edu.hk/event/1215",
+          "source_text": "申請期：2026年9月30日至10月30日；頁面標題誤寫「2026年入學」，Owner 確認內容為 2027-28",
+          "evidence_url": "https://admission.pkms.edu.hk/event/1213",
           "confidence": "high",
           "event_id": "237-2027_28-application_open-001",
           "extracted_at": "2026-10-26T14:00:00"
         },
         {
           "type": "application_deadline",
-          "date": "2027-01-18",
+          "date": "2026-10-30",
           "date_end": null,
-          "label": "中一自行分配學位申請截止",
+          "label": "中一新生報名截止",
           "academic_year": "2027-28",
-          "source_text": "2. 申請日期：2027年1月4日(星期一)至1月18日(星期一)。",
-          "evidence_url": "https://admission.pkms.edu.hk/event/1215",
+          "source_text": "申請期：2026年9月30日至10月30日",
+          "evidence_url": "https://admission.pkms.edu.hk/event/1213",
           "confidence": "high",
           "event_id": "237-2027_28-application_deadline-001",
           "extracted_at": "2026-10-26T14:00:00"
@@ -3563,6 +3563,30 @@
           "confidence": "high",
           "event_id": "237-2027_28-result-002",
           "extracted_at": "2026-12-02T00:30:01"
+        },
+        {
+          "type": "application_open",
+          "date": "2027-01-04",
+          "date_end": "2027-01-18",
+          "label": "中一自行分配學位申請（網上申請後親身遞交文件）",
+          "academic_year": "2027-28",
+          "source_text": "a. 於2027年1月4日(星期一)至1月18日(星期一)申請培僑「中一自行分配學位」;",
+          "evidence_url": "https://admission.pkms.edu.hk/event/1215",
+          "confidence": "high",
+          "event_id": "237-2027_28-application_open-002",
+          "extracted_at": "2026-12-02T01:17:20"
+        },
+        {
+          "type": "application_deadline",
+          "date": "2027-01-18",
+          "date_end": null,
+          "label": "中一自行分配學位申請截止",
+          "academic_year": "2027-28",
+          "source_text": "2. 申請日期：2027年1月4日(星期一)至1月18日(星期一)。",
+          "evidence_url": "https://admission.pkms.edu.hk/event/1215",
+          "confidence": "high",
+          "event_id": "237-2027_28-application_deadline-002",
+          "extracted_at": "2026-12-02T01:17:20"
         }
       ]
     },
@@ -19412,6 +19436,18 @@
           "confidence": "single_source",
           "event_id": "44-2026_27-interview-001",
           "extracted_at": "2026-10-25T12:19:52"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-05",
+          "date_end": null,
+          "label": "中一入學資訊日（講座 11:00／14:00，展覽 10:00–16:00，11-06 起報名，額滿即止）",
+          "academic_year": "2027-28",
+          "source_text": "2026-2027年度 崇真資訊日 2026年12月5日（星期六） 中一入學講座 時間：上午十一時及下午二時 學科及活動展覽 時間：上午十時至下午四時 中一入學諮詢攤位 參加者可於2026年11月6日上午九時正在本校網頁報名登記，額滿即止。",
+          "evidence_url": "https://www.ttc.edu.hk/uploads/news/files/info2627.pdf",
+          "confidence": "high",
+          "event_id": "44-2027_28-info_day-001",
+          "extracted_at": "2026-12-02T01:17:20"
         }
       ],
       "banding_tier": "Band 2"
@@ -35003,6 +35039,18 @@
           "confidence": "high",
           "extracted_at": "2026-11-16",
           "event_id": "411-2027_28-application_deadline-001"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-10-24",
+          "date_end": null,
+          "label": "學校資訊日（13:30–18:00，學校介紹、校園巡遊、自由體驗）",
+          "academic_year": "2027-28",
+          "source_text": "日期：2026年10月24日(星期六) 時間：下午1時30分至下午6時 活動內容：學校介紹、校園巡遊、自由體驗",
+          "evidence_url": "https://www.lwlc.edu.hk/CustomPage/paragraphGroup.aspx?webPageId=63&pageId=112&nnnid=194",
+          "confidence": "high",
+          "event_id": "411-2027_28-info_day-001",
+          "extracted_at": "2026-12-02T01:17:20"
         }
       ]
     },
