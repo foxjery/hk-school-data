@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-11-29T14:58:43Z",
+  "updated_at": "2026-12-02T00:30:01Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -3494,27 +3494,75 @@
         },
         {
           "type": "application_open",
-          "date": "2026-09-30",
-          "date_end": "2026-10-30",
-          "label": "中一新生報名（網上；獲邀者出席入學評估）",
+          "date": "2027-01-04",
+          "date_end": "2027-01-18",
+          "label": "中一自行分配學位申請（網上申請後親身遞交文件）",
           "academic_year": "2027-28",
-          "source_text": "申請期：2026年9月30日至10月30日；頁面標題誤寫「2026年入學」，Owner 確認內容為 2027-28",
-          "evidence_url": "https://admission.pkms.edu.hk/event/1213",
+          "source_text": "a. 於2027年1月4日(星期一)至1月18日(星期一)申請培僑「中一自行分配學位」;",
+          "evidence_url": "https://admission.pkms.edu.hk/event/1215",
           "confidence": "high",
           "event_id": "237-2027_28-application_open-001",
           "extracted_at": "2026-10-26T14:00:00"
         },
         {
           "type": "application_deadline",
-          "date": "2026-10-30",
+          "date": "2027-01-18",
           "date_end": null,
-          "label": "中一新生報名截止",
+          "label": "中一自行分配學位申請截止",
           "academic_year": "2027-28",
-          "source_text": "申請期：2026年9月30日至10月30日",
-          "evidence_url": "https://admission.pkms.edu.hk/event/1213",
+          "source_text": "2. 申請日期：2027年1月4日(星期一)至1月18日(星期一)。",
+          "evidence_url": "https://admission.pkms.edu.hk/event/1215",
           "confidence": "high",
           "event_id": "237-2027_28-application_deadline-001",
           "extracted_at": "2026-10-26T14:00:00"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-05",
+          "date_end": null,
+          "label": "80周年校慶開放日暨嘉年華（含中一入學簡介會 10:30–11:30，學校禮堂）",
+          "academic_year": "2027-28",
+          "source_text": "首頁輪播海報（人工目視＋OCR）：培僑中學八十周年校慶 開放日暨嘉年華 2026.12.5（六）；報名表單：日期：2026年12月5日 (星期六)；中一入學簡介會 10:30–11:30",
+          "evidence_url": "https://www.pkms.edu.hk/",
+          "confidence": "high",
+          "event_id": "237-2027_28-info_day-001",
+          "extracted_at": "2026-12-02T00:30:01"
+        },
+        {
+          "type": "interview",
+          "date": "2027-03-13",
+          "date_end": null,
+          "label": "中一自行分配學位面試（約見全部申請學生）",
+          "academic_year": "2027-28",
+          "source_text": "5. 學校將於2027年3月13日(星期六) 約見全部申請學生出席面試，約見時間將會另函通知；",
+          "evidence_url": "https://admission.pkms.edu.hk/event/1215",
+          "confidence": "high",
+          "event_id": "237-2027_28-interview-001",
+          "extracted_at": "2026-12-02T00:30:01"
+        },
+        {
+          "type": "result",
+          "date": "2027-03-31",
+          "date_end": null,
+          "label": "中一自行分配學位正取通知（電話及電郵）",
+          "academic_year": "2027-28",
+          "source_text": "已獲納入自行分配學位正取名單之學生將於2027年3月31日(星期三) 以電話及電郵通知；",
+          "evidence_url": "https://admission.pkms.edu.hk/event/1215",
+          "confidence": "high",
+          "event_id": "237-2027_28-result-001",
+          "extracted_at": "2026-12-02T00:30:01"
+        },
+        {
+          "type": "result",
+          "date": "2027-07-06",
+          "date_end": null,
+          "label": "統一派位結果公布（經就讀小學）",
+          "academic_year": "2027-28",
+          "source_text": "學位分配結果將於2027年7月6日(星期二)由教育局透過就讀小學公佈。",
+          "evidence_url": "https://admission.pkms.edu.hk/event/1215",
+          "confidence": "high",
+          "event_id": "237-2027_28-result-002",
+          "extracted_at": "2026-12-02T00:30:01"
         }
       ]
     },
