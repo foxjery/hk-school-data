@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-03T06:07:44Z",
+  "updated_at": "2026-12-03T07:11:22Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -20186,6 +20186,18 @@
           "extracted_at": "2026-11-15",
           "date_end": null,
           "evidence_url": "https://bhnkc.edu.hk/%e5%85%a5%e5%ad%b8%e7%94%b3%e8%ab%8b/%e4%b8%ad%e4%b8%80%e5%85%a5%e5%ad%b8%e7%94%b3%e8%ab%8b/"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-11-22",
+          "date_end": null,
+          "label": "升中資訊日 2026（12:30–15:30；升中講座及學生表演、主題展覽及攤位、校園導賞）",
+          "academic_year": "2027-28",
+          "source_text": "誠邀小學生及家長走進佛教何南金中學，透過升中講座、學生表演、主題體驗及校園導賞，認識本校的課程特色、學生發展及校園生活。\n2026年11月22日（星期日）\n下午 12:30–3:30",
+          "evidence_url": "https://bhnkc.edu.hk/升中資訊日-2026/",
+          "confidence": "high",
+          "event_id": "94-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T07:11:22Z"
         }
       ],
       "banding_tier": "Band 2"
@@ -33805,6 +33817,18 @@
           "confidence": "medium",
           "event_id": "316-2025_26-interview-001",
           "extracted_at": "2026-10-29T17:00:00"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-05",
+          "date_end": null,
+          "label": "26-27 學校資訊日（09:30–12:00／13:00–16:30；升中講座 10:30、14:00；需登記）",
+          "academic_year": "2027-28",
+          "source_text": "INFO DAY\n學校資訊日\nDecember 2026 (Sat)\n2026年12月5日（星期六）\n09:30-12:00 / 13:00-16:30",
+          "evidence_url": "https://www.sja.edu.hk/download/Resource/fileDoc/2026-27/20261008_infoday_A5_V6.pdf",
+          "confidence": "high",
+          "event_id": "316-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T07:11:22Z"
         }
       ]
     },
@@ -36801,6 +36825,18 @@
           "confidence": "high",
           "event_id": "286-2027_28-application_deadline-001",
           "extracted_at": "2026-11-25T05:24:06Z"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-05",
+          "date_end": null,
+          "label": "開放日（校方亦稱學校資訊日；10:00–17:00）",
+          "academic_year": "2027-28",
+          "source_text": "2026年12月5日（六）\n上午10 時至下午5時\n升中資訊日活動內容",
+          "evidence_url": "https://www.lfh.edu.hk/school/calendar.html",
+          "confidence": "high",
+          "event_id": "286-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T07:11:22Z"
         }
       ],
       "self_healing_active": false
