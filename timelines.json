@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-03T01:01:14Z",
+  "updated_at": "2026-12-03T02:08:32Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -24920,7 +24920,7 @@
           "label": "申請表格上載",
           "academic_year": "2027-28",
           "source_text": "Application Form will be uploaded on 21st November, 2026",
-          "evidence_url": "https://www.olc.edu.hk/index.php/s1-admission/",
+          "evidence_url": "https://www.olc.edu.hk/wp-content/uploads/2026/11/S1-DP-Application-Form-for-2027-28.pdf",
           "confidence": "high",
           "event_id": "306-2027_28-application_open-001",
           "extracted_at": "2026-10-25T21:05:25"
@@ -24948,6 +24948,18 @@
           "confidence": "high",
           "event_id": "306-2027_28-interview-001",
           "extracted_at": "2026-10-25T21:05:25"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-11-21",
+          "date_end": null,
+          "label": "校曆預告：學校資訊日（2026-27 校曆；11-23 為資訊日後學校假期；2027-28 中一自行分配申請表同日於首頁彈窗上載）",
+          "academic_year": "2027-28",
+          "source_text": "School Information Day 學校資訊日；School Holiday after School Information Day 學校資訊日後學校假期。2026-2027 學年校曆：學校資訊日 2026 年 11 月 21 日（星期六）、補假 2026 年 11 月 23 日（星期一）（人工目視，Owner 12-03 批准）",
+          "evidence_url": "https://www.olc.edu.hk/wp-content/uploads/2026/09/2026-2027-School-Calendar.pdf",
+          "confidence": "medium",
+          "event_id": "306-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T02:08:32"
         }
       ],
       "banding_tier": "Band 2"
