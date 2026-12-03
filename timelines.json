@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-03T07:37:43Z",
+  "updated_at": "2026-12-03T09:05:40Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -22485,6 +22485,18 @@
           "extracted_at": "2026-11-15",
           "date_end": null,
           "evidence_url": "https://www.skhasms.edu.hk/s1_c.php"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-11-28",
+          "date_end": null,
+          "label": "校曆預告：開放日",
+          "academic_year": "2027-28",
+          "source_text": "28/11/2026 開放日\n（校曆掃描圖；活動日期 2026-11-28；人工目視，Owner 12-03 批准）",
+          "evidence_url": "https://www.skhasms.edu.hk/parent/skhasms_calender_2627.pdf",
+          "confidence": "high",
+          "event_id": "297-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T09:05:40Z"
         }
       ],
       "banding_tier": "Band 2"
@@ -36094,6 +36106,30 @@
           "confidence": "high",
           "event_id": "223-2027_28-application_deadline-001",
           "extracted_at": "2026-11-24T12:47:44Z"
+        },
+        {
+          "type": "interview",
+          "date": "2027-01-30",
+          "date_end": null,
+          "label": "中一自行分配學位面試",
+          "academic_year": "2027-28",
+          "source_text": "面試日期為 2027 年 1 月 30 日。",
+          "evidence_url": "https://cwcc.edu.hk/sites/default/files/sites/default/files/2026_sspa_information_and_admission_procedure.pdf",
+          "confidence": "high",
+          "event_id": "223-2027_28-interview-001",
+          "extracted_at": "2026-12-03T09:05:40Z"
+        },
+        {
+          "type": "result",
+          "date": "2027-03-31",
+          "date_end": null,
+          "label": "中一自行分配學位正取通知",
+          "academic_year": "2027-28",
+          "source_text": "學校將於 2027 年 3 月 31 日以郵寄、電話及電郵通知成功申請「自行分配學位」的學生家長。",
+          "evidence_url": "https://cwcc.edu.hk/sites/default/files/sites/default/files/2026_sspa_information_and_admission_procedure.pdf",
+          "confidence": "high",
+          "event_id": "223-2027_28-result-001",
+          "extracted_at": "2026-12-03T09:05:40Z"
         }
       ]
     },
@@ -36146,6 +36182,30 @@
           "confidence": "high",
           "event_id": "254-2027_28-application_deadline-001",
           "extracted_at": "2026-11-24T12:47:44Z"
+        },
+        {
+          "type": "interview",
+          "date": "2027-03-06",
+          "date_end": null,
+          "label": "中一自行分配學位面試",
+          "academic_year": "2027-28",
+          "source_text": "面試日期：2027 年 3 月 6 日（星期六）。所有申請者均需參加面試。",
+          "evidence_url": "https://www.ychlpyss.edu.hk/~lpy/form1/s1dpnotes2728.pdf",
+          "confidence": "high",
+          "event_id": "254-2027_28-interview-001",
+          "extracted_at": "2026-12-03T09:05:40Z"
+        },
+        {
+          "type": "result",
+          "date": "2027-03-31",
+          "date_end": null,
+          "label": "中一自行分配學位正取通知",
+          "academic_year": "2027-28",
+          "source_text": "成功獲納入「自行分配學位正取名單」的申請者將於 2027 年 3 月 31 日(星期三)接獲本校",
+          "evidence_url": "https://www.ychlpyss.edu.hk/~lpy/form1/s1dpnotes2728.pdf",
+          "confidence": "high",
+          "event_id": "254-2027_28-result-001",
+          "extracted_at": "2026-12-03T09:05:40Z"
         }
       ]
     },
@@ -36254,6 +36314,42 @@
           "confidence": "high",
           "event_id": "330-2027_28-application_deadline-001",
           "extracted_at": "2026-11-24T12:47:44Z"
+        },
+        {
+          "type": "interview",
+          "date": "2027-03-13",
+          "date_end": null,
+          "label": "中一自行分配學位面試",
+          "academic_year": "2027-28",
+          "source_text": "本校將約見所有申請學生。面試將會在2027年3月13日(星期六)進行，並以電話通知申請人面試時間。",
+          "evidence_url": "https://www.tsac.edu.hk/admission",
+          "confidence": "high",
+          "event_id": "330-2027_28-interview-001",
+          "extracted_at": "2026-12-03T09:05:40Z"
+        },
+        {
+          "type": "result",
+          "date": "2027-03-31",
+          "date_end": null,
+          "label": "中一自行分配學位正取通知",
+          "academic_year": "2027-28",
+          "source_text": "本校將透過書面及電話於2027年3月31日通知自行分配學位申請程序下的正取學生之家長。",
+          "evidence_url": "https://www.tsac.edu.hk/admission",
+          "confidence": "high",
+          "event_id": "330-2027_28-result-001",
+          "extracted_at": "2026-12-03T09:05:40Z"
+        },
+        {
+          "type": "result",
+          "date": "2027-07-06",
+          "date_end": null,
+          "label": "中一自行分配學位及統一派位結果公布",
+          "academic_year": "2027-28",
+          "source_text": "正式申請結果將於2027年7月6日與統一派位結果同時公布。",
+          "evidence_url": "https://www.tsac.edu.hk/admission",
+          "confidence": "high",
+          "event_id": "330-2027_28-result-002",
+          "extracted_at": "2026-12-03T09:05:40Z"
         }
       ]
     },
