@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-03T02:08:32Z",
+  "updated_at": "2026-12-03T05:57:03Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -7144,6 +7144,18 @@
           "confidence": "high",
           "event_id": "50-2027_28-result-001",
           "extracted_at": "2026-10-25T11:31:28"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-10-03",
+          "date_end": null,
+          "label": "中一入學簡介會（招生頁提供簡報下載）",
+          "academic_year": "2027-28",
+          "source_text": "請點擊此處下載2026年10月3日中一資訊簡介會的簡報。",
+          "evidence_url": "https://www2.ghs.edu.hk/admission",
+          "confidence": "high",
+          "event_id": "50-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T05:57:03Z"
         }
       ],
       "self_healing_active": false
@@ -7744,6 +7756,18 @@
           "confidence": "high",
           "event_id": "131-2027_28-application_open-001",
           "extracted_at": "2026-10-26T05:30:03"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-12",
+          "date_end": null,
+          "label": "24 周年開放日（含 2027-2028 S.1 Briefing Session 及校園參觀）",
+          "academic_year": "2027-28",
+          "source_text": "United Christian College (Kowloon East) 24th Anniversary Open Day will be held on 12th December, 2026 (Saturday).\n（活動日期：2026-12-12）",
+          "evidence_url": "https://www.uccke.edu.hk/2026/09/05/24th-anniversary-open-day/",
+          "confidence": "high",
+          "event_id": "131-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T05:57:03Z"
         }
       ]
     },
@@ -23343,6 +23367,18 @@
           "confidence": "high",
           "event_id": "416-2027_28-result-001",
           "extracted_at": "2026-10-25T21:25:00"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-05",
+          "date_end": null,
+          "label": "School Information Day 學校資訊日（10:00–16:45，公開）",
+          "academic_year": "2027-28",
+          "source_text": "Date: 5th Dec 2026, Saturday (Open to Public)\nTime: 10:00AM to 4:45PM",
+          "evidence_url": "http://www.iktmc.edu.hk/iktmc_website/join-us-for-our-school-information-day/",
+          "confidence": "high",
+          "event_id": "416-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T05:57:03Z"
         }
       ],
       "banding_tier": "Band 2"
@@ -24534,6 +24570,18 @@
           "confidence": "high",
           "event_id": "212-2027_28-result-001",
           "extracted_at": "2026-11-10T16:00:00"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-11-28",
+          "date_end": null,
+          "label": "校曆預告：F.1 Information Day（後備日 2026-12-05）",
+          "academic_year": "2027-28",
+          "source_text": "27/11: F.1 Information Day Preparation (p.m. session)\n28/11: F.1 Information Day\n5/12: Fallback Date for F.1 Information Day\n（2026-2027 校曆；活動日期 2026-11-28，後備日 2026-12-05）",
+          "evidence_url": "https://www.mfs1.edu.hk/attachment/upload/files/calendar_2026-2027.pdf",
+          "confidence": "high",
+          "event_id": "212-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T05:57:03Z"
         }
       ],
       "banding_tier": "Band 2"
@@ -30247,6 +30295,18 @@
           "confidence": "high",
           "event_id": "190-2027_28-result-001",
           "extracted_at": "2026-10-26T05:40:58"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-11-14",
+          "date_end": null,
+          "label": "同樂日暨升中資訊日",
+          "academic_year": "2027-28",
+          "source_text": "同樂日暨升中資訊日\n2026-11-14 (星期六)",
+          "evidence_url": "https://www.laichack.edu.hk/Content/02_school_life/02_Activity/displaySingleActivity.aspx?activityId=1519&ct=activity&styleId=2",
+          "confidence": "high",
+          "event_id": "190-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T05:57:03Z"
         }
       ],
       "banding_tier": "Band 3"
@@ -32756,6 +32816,18 @@
           "confidence": "medium",
           "event_id": "26-2025_26-result-001",
           "extracted_at": "2026-10-29T17:00:00"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-11",
+          "date_end": "2026-12-12",
+          "label": "2026-2027 開放日（12-11 校園導賞暨 3D 打印陀螺工作坊，個人及學校單位；12-12 物理科學 STEM 陀螺課程暨北協盃，個人或學校單位）",
+          "academic_year": "2027-28",
+          "source_text": "【供個人名義及學校單位報名 】2026年12月11日(星期五)開放日「校園導賞 暨 3D打印陀螺工作坊Open to School Groups and Individuals\n【只供學校單位報名】 2026年12月12日 (星期六)開放日 「物理科學STEM陀螺課程 暨 激戰陀螺北協盃」For School Groups only\n【只供個人名義報名】2026年12月12 日(星期六) 開放日 「物理科學STEM陀螺課程」For Individuals only",
+          "evidence_url": "https://www.clsnp.edu.hk/visit",
+          "confidence": "high",
+          "event_id": "26-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T05:57:03Z"
         }
       ]
     },
@@ -32878,6 +32950,18 @@
           "confidence": "verified",
           "event_id": "79-2027_28-result-001",
           "extracted_at": "2026-10-29T16:00:00"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-02",
+          "date_end": null,
+          "label": "百樂體驗日（升中生活體驗）",
+          "academic_year": "2027-28",
+          "source_text": "02/12/2026\n20261202 百樂體驗日\n（活動日期：2026-12-02）",
+          "evidence_url": "https://lplss.edu.hk/",
+          "confidence": "high",
+          "event_id": "79-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T05:57:03Z"
         }
       ]
     },
@@ -32957,6 +33041,18 @@
           "confidence": "medium",
           "event_id": "105-2025_26-interview-001",
           "extracted_at": "2026-10-29T17:00:00"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-12",
+          "date_end": null,
+          "label": "2026-27 年度開放日",
+          "academic_year": "2027-28",
+          "source_text": "2026-27年度開放日\n2026-12-12",
+          "evidence_url": "https://www.clbss.edu.hk/latest_news/2026-27%E5%B9%B4%E5%BA%A6%E9%96%8B%E6%94%BE%E6%97%A5",
+          "confidence": "high",
+          "event_id": "105-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T05:57:03Z"
         }
       ]
     },
@@ -33723,6 +33819,18 @@
           "confidence": "medium",
           "event_id": "339-2025_26-result-001",
           "extracted_at": "2026-10-29T17:00:00"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-11-28",
+          "date_end": null,
+          "label": "南華八十周年校慶開放日（11:00–16:00；歡迎小學生、升中學生、校友）",
+          "academic_year": "2027-28",
+          "source_text": "日期：2026年11月28日（星期六）\n時間：11:00至 16:00\n歡迎校友、升中同學、家長參與",
+          "evidence_url": "https://www.nwcss.edu.hk/zh_tw/anniversary/view?id=8",
+          "confidence": "high",
+          "event_id": "339-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T05:57:03Z"
         }
       ]
     },
@@ -34464,6 +34572,18 @@
           "confidence": "high",
           "event_id": "292-2027_28-application_deadline-001",
           "extracted_at": "2026-11-04T12:00:00"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-12",
+          "date_end": null,
+          "label": "學校資訊日（SKHSBS Information Day）",
+          "academic_year": "2027-28",
+          "source_text": "2026-12-11\n拍照日（班相）\n2026-12-12\n學校資訊日\n2026-12-14",
+          "evidence_url": "https://www.skhsbs.edu.hk/",
+          "confidence": "high",
+          "event_id": "292-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T05:57:03Z"
         }
       ]
     },
@@ -35441,6 +35561,18 @@
           "confidence": "high",
           "event_id": "95-2027_28-result-001",
           "extracted_at": "2026-11-16"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-11-21",
+          "date_end": null,
+          "label": "學校資訊日「學生成果展×遊藝體驗@鳳翎」（09:00–16:30）",
+          "academic_year": "2027-28",
+          "source_text": "日期：2026年11月21日 (星期六)\n時間：上午9時至下午4時30分",
+          "evidence_url": "https://www.bwflc.edu.hk/CustomPage/136/leaflet.pdf",
+          "confidence": "high",
+          "event_id": "95-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T05:57:03Z"
         }
       ]
     },
@@ -35507,6 +35639,18 @@
           "confidence": "high",
           "event_id": "101-2027_28-result-002",
           "extracted_at": "2026-11-16"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-11-01",
+          "date_end": null,
+          "label": "多元潛能建構課程暨學校簡介會（220+ 高小同學及家長）",
+          "academic_year": "2027-28",
+          "source_text": "2026年11月1日，佛教茂峰法師紀念中學舉辦 「多元潛能建構課程暨學校簡介會」，吸引超過 220位高小同學及家長到校參與",
+          "evidence_url": "https://www.bmf.edu.hk/article/490",
+          "confidence": "high",
+          "event_id": "101-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T05:57:03Z"
         }
       ]
     },
@@ -35718,6 +35862,18 @@
           "confidence": "high",
           "event_id": "253-2027_28-application_deadline-001",
           "extracted_at": "2026-11-24T12:47:44Z"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-12",
+          "date_end": null,
+          "label": "升中資訊日（09:30–12:30；校園導覽、中一啟航講座、中學學習體驗）",
+          "academic_year": "2027-28",
+          "source_text": "日期：2026年12月12日\n時間：上午9:30-下午12:30\n地點：本校（將軍澳毓雅里10號）\n校園導覽\n「中一啟航-邁向成功路講座\n中學學習體驗\n（人工目視，Owner 12-03 批准 AI 先確認；活動日期：2026-12-12）",
+          "evidence_url": "https://www.lcp.edu.hk/attachment/banner/1791853730mPn5Z.jpg",
+          "confidence": "high",
+          "event_id": "253-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T05:57:03Z"
         }
       ]
     },
@@ -35770,6 +35926,18 @@
           "confidence": "high",
           "event_id": "260-2027_28-interview-001",
           "extracted_at": "2026-11-24T12:47:44Z"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-11-14",
+          "date_end": null,
+          "label": "三十五周年校慶開放日暨升中資訊日（另 11-13 校慶典禮暨校園導賞日）",
+          "academic_year": "2027-28",
+          "source_text": "11月13日（五）\n11月14日（六）\n三十五周年校慶開放日\n登升中資訊日\n12月12日（六）\n（人工目視，Owner 12-03 批准 AI 先確認；活動日期：2026-11-14）",
+          "evidence_url": "https://www.hongai.edu.hk/attachment/news/cover/cover_1791990062upGcv.png",
+          "confidence": "high",
+          "event_id": "260-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T05:57:03Z"
         }
       ]
     },
@@ -35802,6 +35970,18 @@
           "confidence": "high",
           "event_id": "295-2027_28-result-001",
           "extracted_at": "2026-11-24T12:47:44Z"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-05",
+          "date_end": null,
+          "label": "升中資訊日（下午舉行；講座「適性揚才的幸福校園」）",
+          "academic_year": "2027-28",
+          "source_text": "學校將於 12月5日 (星期六) 下午舉行「升中資訊日」，節目豐富，當中包括︰\n（活動日期：2026-12-05，文章 2026-11-02 發布）",
+          "evidence_url": "https://www.skhsslmc.edu.hk/14465/26-27%e5%b9%b4%e5%ba%a6-%e5%8d%87%e4%b8%ad%e8%b3%87%e8%a8%8a%e6%97%a5/",
+          "confidence": "high",
+          "event_id": "295-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T05:57:03Z"
         }
       ]
     },
@@ -35874,6 +36054,18 @@
           "confidence": "high",
           "event_id": "428-2027_28-application_deadline-001",
           "extracted_at": "2026-11-24T12:47:44Z"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-11-07",
+          "date_end": null,
+          "label": "資訊日 2026",
+          "academic_year": "2027-28",
+          "source_text": "資訊日 2026\n2026-11-07\n本校於11月7日舉行資訊日",
+          "evidence_url": "http://www.cghc.edu.hk/schoolsite/index.php?mact=News,cntnt01,detail,0&cntnt01articleid=1582&cntnt01origid=195&cntnt01detailtemplate=news_detail&cntnt01returnid=231",
+          "confidence": "high",
+          "event_id": "428-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T05:57:03Z"
         }
       ]
     },
@@ -36002,6 +36194,18 @@
           "confidence": "high",
           "event_id": "341-2027_28-result-001",
           "extracted_at": "2026-11-24T14:26:01Z"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-13",
+          "date_end": null,
+          "label": "55 周年學校開放日（家長、校友及社區人士）",
+          "academic_year": "2027-28",
+          "source_text": "為慶祝創校五十五載，本校將於 12月13日(星期日) 隆重舉行「55周年學校開放日」\n（活動日期：2026-12-13，文章 27/11/2026 發布）",
+          "evidence_url": "https://www.pochiu.edu.hk/latest_new/%E3%80%90%E6%A0%A1%E5%9C%92%E9%A0%90%E5%91%8A%E3%80%91%E5%A4%A9%E4%B8%BB%E6%95%99%E6%99%AE%E7%85%A7%E4%B8%AD%E5%AD%B855%E5%91%A8%E5%B9%B4%E5%AD%B8%E6%A0%A1%E9%96%8B%E6%94%BE%E6%97%A5",
+          "confidence": "high",
+          "event_id": "341-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T05:57:03Z"
         }
       ]
     },
@@ -36058,6 +36262,18 @@
           "confidence": "high",
           "event_id": "451-2027_28-result-002",
           "extracted_at": "2026-11-24T14:26:01Z"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-11-28",
+          "date_end": null,
+          "label": "親子「摘星」體驗日（小學家長及同學；校園參觀及講座）",
+          "academic_year": "2027-28",
+          "source_text": "28/11/2026 親子「摘星」體驗日\n（活動日期：2026-11-28）",
+          "evidence_url": "https://www.tllf.edu.hk/article/22",
+          "confidence": "high",
+          "event_id": "451-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T05:57:03Z"
         }
       ]
     },
@@ -36177,6 +36393,18 @@
           "confidence": "high",
           "event_id": "348-2027_28-application_deadline-001",
           "extracted_at": "2026-11-25T01:44:52Z"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-13",
+          "date_end": null,
+          "label": "張沛松紀念中學「升中簡介會2026」（13:00–16:00；STE@M 工作坊、校園導賞）",
+          "academic_year": "2027-28",
+          "source_text": "日期：2026 年 12 月 13 日〈星期日〉\n時間：下午 1 時至 4 時",
+          "evidence_url": "https://www.cpc.edu.hk/",
+          "confidence": "high",
+          "event_id": "348-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T05:57:03Z"
         }
       ],
       "self_healing_active": false
@@ -36549,6 +36777,18 @@
           "confidence": "high",
           "event_id": "19-2027_28-result-002",
           "extracted_at": "2026-11-25T05:24:06Z"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-10-17",
+          "date_end": null,
+          "label": "2026 學校資訊日（14:00–16:00；升中講座、學校遊蹤、師生交流、英語劇場）",
+          "academic_year": "2027-28",
+          "source_text": "日期：17.10.2026（六）\n時間：2:00-4:00PM\n升中講座\n師生交流\n英語劇場\n（人工目視，Owner 12-03 批准 AI 先確認；活動日期：2026-10-17）",
+          "evidence_url": "https://plkylsc.edu.hk/sites/default/files/26infoday_poster.png",
+          "confidence": "high",
+          "event_id": "19-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T05:57:03Z"
         }
       ],
       "self_healing_active": false
