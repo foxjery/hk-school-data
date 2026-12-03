@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-03T09:05:40Z",
+  "updated_at": "2026-12-03T10:19:51Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -5232,6 +5232,18 @@
           "confidence": "high",
           "event_id": "372-2027_28-application_open-001",
           "extracted_at": "2026-10-26T13:00:00"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-11-14",
+          "date_end": null,
+          "label": "中一入學講座 2027-28（14:00 學校禮堂；會後可選校園導覽）",
+          "academic_year": "2027-28",
+          "source_text": "Admission Talk for Form ONE (2027-2028)\nDear Parents of P.6 students,\nWe’re delighted to invite you to our Form One Admission Talk on\nSaturday, 14th November, 2026 at 2:00 pm\nin our School Hall.\n（活動日期 2026-11-14）",
+          "evidence_url": "https://web.wahyan.edu.hk/admission-2027-2028/",
+          "confidence": "high",
+          "event_id": "372-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T10:19:51Z"
         }
       ],
       "self_healing_active": false
@@ -35981,6 +35993,18 @@
           "confidence": "high",
           "event_id": "198-2027_28-result-002",
           "extracted_at": "2026-11-16"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-12",
+          "date_end": "2026-12-13",
+          "label": "學校開放日暨升中資訊講座（12/12 11:00–17:00；12/13 11:00–16:30；校園導賞、攤位遊戲、學生表演、課堂體驗）",
+          "academic_year": "2027-28",
+          "source_text": "學校開放日\n2026年12月12日 11:00-17:00\n2026年12月13日 11:00-16:30\n升中資訊講座 校園導賞\n攤位遊戲 學生表演\n（圖片來源：首頁橫幅 2627 升中活動系列；Vision OCR＋人工目視，Owner 12-03 批准）",
+          "evidence_url": "https://www.lingnan.edu.hk/tc/",
+          "confidence": "high",
+          "event_id": "198-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T10:19:51Z"
         }
       ]
     },
@@ -36130,6 +36154,18 @@
           "confidence": "high",
           "event_id": "223-2027_28-result-001",
           "extracted_at": "2026-12-03T09:05:40Z"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-05",
+          "date_end": null,
+          "label": "中一入學座談會 2026（第一場 10:00–12:00；第二場 14:00–16:00；一對一模擬面試、課程介紹、校友分享）",
+          "academic_year": "2027-28",
+          "source_text": "Date: 5 December 2026 (Saturday) Time:\nSession 1: 10:00 AM – 12:00 PM\nSession 2: 2:00 PM – 4:00 PM\nVenue: Caritas Wu Cheng-Chung College (4 Chung Yat Street, Tung Chung)",
+          "evidence_url": "https://www.cwcc.edu.hk/en/information-day",
+          "confidence": "high",
+          "event_id": "223-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T10:19:51Z"
         }
       ]
     },
