@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-03T10:19:51Z",
+  "updated_at": "2026-12-03T10:28:39Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -36386,6 +36386,18 @@
           "confidence": "high",
           "event_id": "330-2027_28-result-002",
           "extracted_at": "2026-12-03T09:05:40Z"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-05",
+          "date_end": null,
+          "label": "學校開放日（09:30–12:00／13:30–16:00；中一自行分配學位申請）",
+          "academic_year": "2027-28",
+          "source_text": "台山商會中學\n開放日\n2026年12月5日（六）\n時間：9:30 -12:00\n13:30-16:00\n（圖片來源：學校開放日海報；Vision OCR＋人工目視，Owner 12-03 批准）",
+          "evidence_url": "https://www.tsac.edu.hk/post/2026-2027-openday",
+          "confidence": "high",
+          "event_id": "330-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T10:28:39Z"
         }
       ]
     },
