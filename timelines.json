@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-03T05:57:03Z",
+  "updated_at": "2026-12-03T06:07:44Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -9993,6 +9993,18 @@
           "confidence": "high",
           "event_id": "2-2027_28-application_deadline-001",
           "extracted_at": "2026-10-25T11:26:50"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-10-17",
+          "date_end": null,
+          "label": "G7 (F.1) Admissions Talk（09:30–10:30 予 DPS 及受邀小學；11:30–12:30 公眾）",
+          "academic_year": "2027-28",
+          "source_text": "Admissions Talk for Parents of DPS & Other Invited Schools: 09:30–10:30, 17 October 2026 (Saturday)\nAdmissions Talk for the Public: 11:30–12:30, 17 October 2026 (Saturday)",
+          "evidence_url": "https://www.dbs.edu.hk/index.php?s=admission&m=latestnews",
+          "confidence": "high",
+          "event_id": "2-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T06:07:44Z"
         }
       ],
       "self_healing_active": false
@@ -19352,6 +19364,18 @@
           "confidence": "high",
           "event_id": "383-2027_28-result-001",
           "extracted_at": "2026-10-26T14:00:00"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-05",
+          "date_end": null,
+          "label": "何明華開放日暨 STEAM 嘉年華（09:00–13:00；10:00 升中簡介會）",
+          "academic_year": "2027-28",
+          "source_text": "日期：2026年12月5日（星期六）\n時間：09:00 - 13:00（10:00 舉行升中簡介會）",
+          "evidence_url": "https://www.bhss.edu.hk/h2_news/H2_news_detail.php?id=265",
+          "confidence": "high",
+          "event_id": "383-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T06:07:44Z"
         }
       ],
       "banding_tier": "Band 2"
@@ -20726,6 +20750,18 @@
           "confidence": "high",
           "event_id": "156-2027_28-result-002",
           "extracted_at": "2026-10-25T20:39:36"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-11",
+          "date_end": "2026-12-12",
+          "label": "升中資訊日 2026（09:30–12:00／13:45–16:00；學校簡介及自行分配學位介紹、校園導覽）",
+          "academic_year": "2027-28",
+          "source_text": "本校謹訂於2026年12月11日（星期五）及12月12日（星期六）舉行升中資訊日\n時間Time: 9:30am to 12:00pm, 1:45pm to 4:00pm",
+          "evidence_url": "https://forms.gle/TdJQeEAxwvSWdqhq8",
+          "confidence": "high",
+          "event_id": "156-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T06:07:44Z"
         }
       ],
       "banding_tier": "Band 2"
@@ -27716,6 +27752,18 @@
           "confidence": "medium",
           "event_id": "415-2027_28-interview-001",
           "extracted_at": "2026-09-11T00:00:00"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-05",
+          "date_end": null,
+          "label": "學習生活體驗日暨 27/28 中一入學資訊講座（13:00–15:00／15:30–17:30）",
+          "academic_year": "2027-28",
+          "source_text": "日期 Date：2026年12月5日（星期六）；Saturday, 5 December 2026\nTime 時間：第一節 First Session - 13:00-15:00；第二節 Second Session - 15:30-17:30",
+          "evidence_url": "https://qos.edu.hk/tc/webpage.php?cid=271&fid=496&ffid=40",
+          "confidence": "high",
+          "event_id": "415-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T06:07:44Z"
         }
       ],
       "banding_tier": "Band 2"
@@ -29917,6 +29965,18 @@
           "confidence": "verified",
           "event_id": "394-2027_28-result-001",
           "extracted_at": "2026-09-22T15:08:05"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-11-22",
+          "date_end": null,
+          "label": "校園導賞日及升中資訊日（09:00–14:00；校園導賞及升學諮詢）",
+          "academic_year": "2027-28",
+          "source_text": "學校現定於2026年11月22日(星期日)舉行校園導賞及升學諮詢\n日期：2026年11月22日(星期日)\n時間：9:00am-2:00pm",
+          "evidence_url": "http://www.ats.edu.hk/index.php/2018-11-26-06-17-11/250-2026-09-29-00-49-20",
+          "confidence": "high",
+          "event_id": "394-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T06:07:44Z"
         }
       ],
       "banding_tier": "Band 3"
@@ -30073,6 +30133,54 @@
           "confidence": "high",
           "event_id": "313-2027_28-result-001",
           "extracted_at": "2026-10-26T05:39:05"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-10-13",
+          "date_end": null,
+          "label": "升中選校資訊日暨實地觀看學生上課（到校參觀 09:20–10:40）",
+          "academic_year": "2027-28",
+          "source_text": "中學校園新體驗\n升中選校資訊日暨實地觀看學生上課\n到校參觀日期\n• 2026年10月13日（星期二）上午09:20-10:40\n•2026年12月3日（星期四）上午08:10-09:30\n• 2026年12月8日（星期二）上午09:20-10:40\n2026 年12月15日（星期二）上午09:20-10:40\n（人工目視，Owner 12-03 批准 AI 先確認）",
+          "evidence_url": "https://www.sscc.edu.hk/banner/155_banner.webp",
+          "confidence": "high",
+          "event_id": "313-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T06:07:44Z"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-03",
+          "date_end": null,
+          "label": "升中選校資訊日暨實地觀看學生上課（到校參觀 08:10–09:30）",
+          "academic_year": "2027-28",
+          "source_text": "中學校園新體驗\n升中選校資訊日暨實地觀看學生上課\n到校參觀日期\n• 2026年10月13日（星期二）上午09:20-10:40\n•2026年12月3日（星期四）上午08:10-09:30\n• 2026年12月8日（星期二）上午09:20-10:40\n2026 年12月15日（星期二）上午09:20-10:40\n（人工目視，Owner 12-03 批准 AI 先確認）",
+          "evidence_url": "https://www.sscc.edu.hk/banner/155_banner.webp",
+          "confidence": "high",
+          "event_id": "313-2027_28-info_day-002",
+          "extracted_at": "2026-12-03T06:07:44Z"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-08",
+          "date_end": null,
+          "label": "升中選校資訊日暨實地觀看學生上課（到校參觀 09:20–10:40）",
+          "academic_year": "2027-28",
+          "source_text": "中學校園新體驗\n升中選校資訊日暨實地觀看學生上課\n到校參觀日期\n• 2026年10月13日（星期二）上午09:20-10:40\n•2026年12月3日（星期四）上午08:10-09:30\n• 2026年12月8日（星期二）上午09:20-10:40\n2026 年12月15日（星期二）上午09:20-10:40\n（人工目視，Owner 12-03 批准 AI 先確認）",
+          "evidence_url": "https://www.sscc.edu.hk/banner/155_banner.webp",
+          "confidence": "high",
+          "event_id": "313-2027_28-info_day-003",
+          "extracted_at": "2026-12-03T06:07:44Z"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-15",
+          "date_end": null,
+          "label": "升中選校資訊日暨實地觀看學生上課（到校參觀 09:20–10:40）",
+          "academic_year": "2027-28",
+          "source_text": "中學校園新體驗\n升中選校資訊日暨實地觀看學生上課\n到校參觀日期\n• 2026年10月13日（星期二）上午09:20-10:40\n•2026年12月3日（星期四）上午08:10-09:30\n• 2026年12月8日（星期二）上午09:20-10:40\n2026 年12月15日（星期二）上午09:20-10:40\n（人工目視，Owner 12-03 批准 AI 先確認）",
+          "evidence_url": "https://www.sscc.edu.hk/banner/155_banner.webp",
+          "confidence": "high",
+          "event_id": "313-2027_28-info_day-004",
+          "extracted_at": "2026-12-03T06:07:44Z"
         }
       ],
       "banding_tier": "Band 3"
@@ -32120,6 +32228,18 @@
           "confidence": "high",
           "event_id": "443-2027_28-result-001",
           "extracted_at": "2026-10-26T06:00:44"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-05",
+          "date_end": null,
+          "label": "校園資訊日（學校簡介會 10:30–11:30／14:00–15:00；課堂體驗、攤位、工作坊）",
+          "academic_year": "2027-28",
+          "source_text": "本校將於12月5日舉行「校園資訊日」\n12月5日 10:30-11:30\n12月5日 14:00-15:00\n（活動日期：2026-12-05，表格 2026-11-13 發佈）",
+          "evidence_url": "https://docs.google.com/forms/d/1KsB9eZhlxwHOMpTZX8NObDUcYFdft9UJUy6sgS7txgU/viewform",
+          "confidence": "high",
+          "event_id": "443-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T06:07:44Z"
         }
       ]
     },
@@ -33376,6 +33496,18 @@
           "confidence": "medium",
           "event_id": "249-2025_26-result-001",
           "extracted_at": "2026-10-29T17:00:00"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-12",
+          "date_end": null,
+          "label": "學校開放日暨升中資訊日 2026（10:00–16:30；家長專題講座 10:00／14:15、模擬面試、攤位）",
+          "academic_year": "2027-28",
+          "source_text": "日期：2026年12月12日 (星期六)\n活動時間：上午 10:00 至 下午 4:30",
+          "evidence_url": "https://docs.google.com/forms/d/e/1FAIpQLSdL7uacjSZjzZo9Kosa6q2LQ4DGHyyc_gMalrpIC1rpIN9pEg/viewform",
+          "confidence": "high",
+          "event_id": "249-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T06:07:44Z"
         }
       ]
     },
@@ -33503,6 +33635,18 @@
           "evidence_url": "https://www.ychtcy.edu.hk/sites/default/files/2027_28zhong_yi_zi_xing_fen_pei_shen_qing_biao_ji_xu_zhi__0.pdf",
           "confidence": "high",
           "event_id": "252-2027_28-application_deadline-001"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-19",
+          "date_end": null,
+          "label": "校曆預告：開放日",
+          "academic_year": "2027-28",
+          "source_text": "開放日\n（2026 年 12 月校曆；開放日 2026-12-19，星期六）",
+          "evidence_url": "https://www.ychtcy.edu.hk/",
+          "confidence": "medium",
+          "event_id": "252-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T06:07:44Z"
         }
       ]
     },
@@ -35297,6 +35441,18 @@
           "confidence": "high",
           "extracted_at": "2026-11-16",
           "event_id": "64-2027_28-result-001"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-11-07",
+          "date_end": null,
+          "label": "26-27 年度鳳翎資訊日（三節 09:00–10:00／10:15–11:15／11:30–12:30，選一節）",
+          "academic_year": "2027-28",
+          "source_text": "日期：2026年11月7日 (六)\n第一節：早上9:00-10:00\n第二節：早上10:15-11:15\n第三節：早上11:30-12:30",
+          "evidence_url": "https://www.twghwflc.edu.hk/tc/news_detail.php?wid=&id=1547&cid=1",
+          "confidence": "high",
+          "event_id": "64-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T06:07:44Z"
         }
       ]
     },
@@ -36150,6 +36306,18 @@
           "confidence": "high",
           "event_id": "364-2027_28-result-001",
           "extracted_at": "2026-11-24T15:49:38Z"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-11-28",
+          "date_end": null,
+          "label": "校曆預告：升中資訊日暨學校開放日（開放日及社區服務日）",
+          "academic_year": "2027-28",
+          "source_text": "28/11     開放日及社區服務日(一) Open Day and Community Service Day (1)\n（2026-2027 校曆；活動日期 2026-11-28）",
+          "evidence_url": "https://www.hktayy3.edu.hk/CustomPage/90/School_Calendar2627.pdf",
+          "confidence": "medium",
+          "event_id": "364-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T06:07:44Z"
         }
       ]
     },
