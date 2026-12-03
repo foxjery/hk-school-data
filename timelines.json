@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-03T00:07:36Z",
+  "updated_at": "2026-12-03T00:51:43Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -9018,6 +9018,18 @@
           "confidence": "high",
           "event_id": "283-2027_28-result-002",
           "extracted_at": "2026-10-25T11:50:33"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-11-07",
+          "date_end": null,
+          "label": "中一入學講座（已舉行）",
+          "academic_year": "2027-28",
+          "source_text": "Our F.1 Admission Talk was held successfully on 7 Nov 2026.",
+          "evidence_url": "https://www.tsk.edu.hk/f1-admission-talk",
+          "confidence": "high",
+          "event_id": "283-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T00:51:43"
         }
       ]
     },
@@ -15510,6 +15522,18 @@
           "confidence": "high",
           "event_id": "274-2027_28-application_deadline-001",
           "extracted_at": "2026-11-24T12:47:44Z"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-06",
+          "date_end": null,
+          "label": "中一自行分配資訊日（9:30–13:00，校務介紹、2027-28 自行分配申請時間表；小六生及家長，免報名）",
+          "academic_year": "2027-28",
+          "source_text": "Information Day 2026 for S1 DP Admission As a Catholic school for girls, SPSS is committed to providing all-round education by upholding core Christian values. We empower students to learn and achieve excellence in both academic and non-academic pursuits. Primary 6 students and their parents are warmly welcome to visit SPSS, meet our school community, experience our vibrant school life and explore diverse learning opportunities. Save the date! No registration is needed. Date: 6 December 2026 (Sunday) Time: 9:30 a.m. to 1:00 p.m. Address: 18A Ventris Road, Happy Valley, Hong Kong",
+          "evidence_url": "http://www.spss.edu.hk/",
+          "confidence": "high",
+          "event_id": "274-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T00:51:43"
         }
       ],
       "self_healing_active": false
@@ -24186,6 +24210,18 @@
           "confidence": "high",
           "event_id": "168-2027_28-result-001",
           "extracted_at": "2026-11-17T21:00:00"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-12",
+          "date_end": null,
+          "label": "中一入學資訊日 Open Day for S1 Admission 2027（校園參觀 10:00–16:30；中一入學講座 14:00–15:30，網上登記；歡迎小四至小六家長）",
+          "academic_year": "2027-28",
+          "source_text": "Open Day for S1 Admission 2027 12-12-2026 (SAT) Campus Visit: 10:00 a.m. to 4:30 p.m. S1 Admission Seminar: 2:00 p.m. to 3:30 p.m. Online registration is available now. Parents of P4 to P6 students are welcome.\n人工目視，Owner 12-03 批准",
+          "evidence_url": "https://www.kyc.edu.hk/attachment/banner/resize/resize_1791510615NX9sc.png",
+          "confidence": "high",
+          "event_id": "168-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T00:51:43"
         }
       ],
       "banding_tier": "Band 2"
