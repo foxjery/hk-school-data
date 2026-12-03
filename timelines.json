@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-03T00:51:43Z",
+  "updated_at": "2026-12-03T01:01:14Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -8878,6 +8878,18 @@
           "confidence": "high",
           "event_id": "279-2027_28-result-002",
           "extracted_at": "2026-11-25T05:24:06Z"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-11-21",
+          "date_end": null,
+          "label": "校曆預告：Information Day（11-23 補假；去年同型活動含中一入學講座）",
+          "academic_year": "2027-28",
+          "source_text": "校方公開 Google Calendar（calendar@sfxc.edu.hk）：2026-11-21 Information Day；2026-11-23 Holiday after Information Day（2026-11-21 為星期六，星期自洽）",
+          "evidence_url": "https://www.google.com/calendar/ical/calendar%40sfxc.edu.hk/public/basic.ics",
+          "confidence": "medium",
+          "event_id": "279-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T01:01:14"
         }
       ],
       "self_healing_active": false
@@ -11766,6 +11778,18 @@
           "confidence": "high",
           "event_id": "14-2027_28-interview-003",
           "extracted_at": "2026-11-17T21:00:00"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-11-07",
+          "date_end": null,
+          "label": "中一入學講座暨開放日（攤位及表演 10:00–16:30；三場中一入學講座 09:00–10:30／11:00–12:30／13:00–14:30，內容相同，網上報名）",
+          "academic_year": "2027-28",
+          "source_text": "Admission Talk and Open Day Information 2026 Date 日期: 7 November 2026 (Saturday) 2026年11月7日 (星期六) Time 時間: 10:00 a.m. - 4:30 p.m. (Booth and Performance 攤位及表演)",
+          "evidence_url": "https://www.plklfc.edu.hk/en/admission-talk-and-open%C2%A0day-2026",
+          "confidence": "high",
+          "event_id": "14-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T01:01:14"
         }
       ],
       "self_healing_active": false
@@ -14014,6 +14038,18 @@
           "confidence": "high",
           "event_id": "155-2027_28-result-001",
           "extracted_at": "2026-10-25T11:42:09"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-11-21",
+          "date_end": null,
+          "label": "入學資訊日（已舉行；對象：準家長及學生）",
+          "academic_year": "2027-28",
+          "source_text": "Admission Info Day 21.Nov.2026 On 21 November, our school successfully hosted its annual Admission Info Day, warmly welcoming prospective parents and students to experience our vibrant campus community.",
+          "evidence_url": "https://www.canossa.edu.hk/en/album-details.php?cid=1&id=165&wid=4",
+          "confidence": "high",
+          "event_id": "155-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T01:01:14"
         }
       ],
       "self_healing_active": false
@@ -24744,6 +24780,18 @@
           "confidence": "high",
           "event_id": "256-2027_28-result-001",
           "extracted_at": "2026-11-17T21:00:00"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-11-28",
+          "date_end": null,
+          "label": "中一入學資訊日（10:00–16:30，學科攤位、家長講座、英語面試工作坊、校園遊蹤、中一體驗課堂；報名已於 2026-11-13 截止）",
+          "academic_year": "2027-28",
+          "source_text": "首頁新聞（2026-10-12 發佈，id=195）內嵌圖片（人工目視＋OCR）：中一入學資訊日 Information Day for S1 Admission（27/28 Academic Year）；Date 日期：28 Nov 2026（Sat）；Time 時間：10:00–16:30；Venue 地點：8 Tong Chun Street, Tseung Kwan O 將軍澳唐俊街8號；活動：學科攤位、家長講座、英語面試工作坊、校園遊蹤、中一體驗課堂等；截止報名日期：13/11/2026",
+          "evidence_url": "https://www.ychwwsss.edu.hk/en/news_details.php?id=195",
+          "confidence": "high",
+          "event_id": "256-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T01:01:14"
         }
       ],
       "banding_tier": "Band 2"
