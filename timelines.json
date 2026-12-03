@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-03T07:11:22Z",
+  "updated_at": "2026-12-03T07:37:43Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -27878,6 +27878,30 @@
           "confidence": "high",
           "event_id": "422-2027_28-result-001",
           "extracted_at": "2026-10-26T11:17:35"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-11-14",
+          "date_end": null,
+          "label": "校曆預告：升中資訊及體驗活動",
+          "academic_year": "2027-28",
+          "source_text": "14,28/11 升中資訊及體驗活動\n（2026-2027 校曆；活動日期 2026-11-14）",
+          "evidence_url": "https://www.yckmc.edu.hk/sites/default/files/files/xiao_li_2026-2027.pdf",
+          "confidence": "high",
+          "event_id": "422-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T07:37:43Z"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-11-28",
+          "date_end": null,
+          "label": "校曆預告：升中資訊及體驗活動（學校開放日）",
+          "academic_year": "2027-28",
+          "source_text": "14,28/11 升中資訊及體驗活動\n（2026-2027 校曆；活動日期 2026-11-28；校曆另列「30/11 學校開放日翌日假期」）",
+          "evidence_url": "https://www.yckmc.edu.hk/sites/default/files/files/xiao_li_2026-2027.pdf",
+          "confidence": "high",
+          "event_id": "422-2027_28-info_day-002",
+          "extracted_at": "2026-12-03T07:37:43Z"
         }
       ],
       "banding_tier": "Band 2"
@@ -31027,6 +31051,30 @@
           "confidence": "high",
           "event_id": "439-2027_28-result-001",
           "extracted_at": "2026-11-10T16:00:00"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-11-21",
+          "date_end": null,
+          "label": "中一入學資訊日（第一回；09:30–12:00）",
+          "academic_year": "2027-28",
+          "source_text": "21/11 中一新生入學資訊日（第一回）\n（2026/2027 校曆；活動日期 2026-11-21；時間 09:30–12:00 取自首頁海報，人工目視，Owner 12-03 批准）",
+          "evidence_url": "https://ccckws.edu.hk/website_public_file/Notice/2026-2027/2026-2027_Sch_Calendar_zh.pdf",
+          "confidence": "high",
+          "event_id": "439-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T07:37:43Z"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-12",
+          "date_end": null,
+          "label": "中一入學資訊日（第二回；10:30–12:00）",
+          "academic_year": "2027-28",
+          "source_text": "12/12 中一新生入學資訊日（第二回）\n（2026/2027 校曆；活動日期 2026-12-12；時間 10:30–12:00 取自首頁海報，人工目視，Owner 12-03 批准）",
+          "evidence_url": "https://ccckws.edu.hk/website_public_file/Notice/2026-2027/2026-2027_Sch_Calendar_zh.pdf",
+          "confidence": "high",
+          "event_id": "439-2027_28-info_day-002",
+          "extracted_at": "2026-12-03T07:37:43Z"
         }
       ],
       "banding_tier": "Band 3"
@@ -34121,6 +34169,18 @@
           "confidence": "medium",
           "event_id": "373-2026_27-result-001",
           "extracted_at": "2026-10-29T17:00:00"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-10-02",
+          "date_end": null,
+          "label": "校曆預告：升中資訊日（下午）",
+          "academic_year": "2027-28",
+          "source_text": "2/10升中資訊日（下午）\n（2026-27 校曆掃描圖；活動日期 2026-10-02；Vision OCR＋人工目視雙核，Owner 12-03 批准）",
+          "evidence_url": "https://www.hktalhk.edu.hk/wp-content/uploads/2026/08/26-27_Calendar.jpg",
+          "confidence": "high",
+          "event_id": "373-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T07:37:43Z"
         }
       ]
     },
@@ -35687,6 +35747,18 @@
           "confidence": "high",
           "event_id": "69-2027_28-result-002",
           "extracted_at": "2026-11-16"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-11-28",
+          "date_end": null,
+          "label": "中一入學資訊日",
+          "academic_year": "2027-28",
+          "source_text": "11月\n28\n中一入學資訊日\n（校網日曆 2026 年 11 月；活動日期 2026-11-28）",
+          "evidence_url": "https://www.lcdmc.edu.hk/",
+          "confidence": "high",
+          "event_id": "69-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T07:37:43Z"
         }
       ]
     },
@@ -36745,6 +36817,18 @@
           "confidence": "high",
           "event_id": "308-2027_28-result-002",
           "extracted_at": "2026-11-25T01:57:55Z"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-10-23",
+          "date_end": null,
+          "label": "中學生活體驗日 2026/27",
+          "academic_year": "2027-28",
+          "source_text": "中學生活體驗日 2026/27\n日期: 23/10/2026\n（依歷屆同欄日期 2025/26=05/02/2026、2024/25=05/11/2024 判為活動日）",
+          "evidence_url": "https://www.ndc.edu.hk/latest_new/%E4%B8%AD%E5%AD%B8%E7%94%9F%E6%B4%BB%E9%AB%94%E9%A9%97%E6%97%A5-202627",
+          "confidence": "high",
+          "event_id": "308-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T07:37:43Z"
         }
       ],
       "self_healing_active": false
@@ -36881,6 +36965,18 @@
           "confidence": "high",
           "event_id": "299-2027_28-result-002",
           "extracted_at": "2026-11-25T05:24:06Z"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-05",
+          "date_end": null,
+          "label": "校曆預告：攤位遊戲及資訊日（校曆未註明對象）",
+          "academic_year": "2027-28",
+          "source_text": "2026-12-05\t2026-12-05\t攤位遊戲及資訊日\n（校曆；活動日期 2026-12-05）",
+          "evidence_url": "https://www.hcs.edu.hk/page/579/?mid=9&m=4549585849768&s=9768368678738",
+          "confidence": "high",
+          "event_id": "299-2027_28-info_day-001",
+          "extracted_at": "2026-12-03T07:37:43Z"
         }
       ],
       "self_healing_active": false
