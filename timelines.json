@@ -24579,7 +24579,7 @@
           "academic_year": "2027-28",
           "source_text": "27/11: F.1 Information Day Preparation (p.m. session)\n28/11: F.1 Information Day\n5/12: Fallback Date for F.1 Information Day\n（2026-2027 校曆；活動日期 2026-11-28，後備日 2026-12-05）",
           "evidence_url": "https://www.mfs1.edu.hk/attachment/upload/files/calendar_2026-2027.pdf",
-          "confidence": "high",
+          "confidence": "medium",
           "event_id": "212-2027_28-info_day-001",
           "extracted_at": "2026-12-03T05:57:03Z"
         }
