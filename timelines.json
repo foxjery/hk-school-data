@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-03T10:28:39Z",
+  "updated_at": "2026-12-04T00:20:23Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -26658,6 +26658,18 @@
           "confidence": "high",
           "event_id": "35-2027_28-result-001",
           "extracted_at": "2026-11-16"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-12",
+          "date_end": null,
+          "label": "彩天開放日暨小六升中模擬面試（開放日 09:30–16:00；升中模擬面試 10:00–11:00／13:30–14:30，自我介紹、英語朗讀及小組討論；報名掃 QR）",
+          "academic_year": "2027-28",
+          "source_text": "彩虹邨天主教英文中學\n彩天開放日 暨小六升中模擬面試\nDecember 12-12-2026\n彩天開放日 時間：09:30-16:00 活動：學生學習成果分享、學校發展介紹、攤位遊戲、親子工作坊等。\n升中模擬面試 時間：10:00-11:00（第一場）13:30-14:30（第二場） 形式：自我介紹、英語朗讀及小組討論。\n報名方法：請用電話掃描以下QR CODE登入網址，填妥表格後提交。\n（圖片來源：首頁彈窗 iframe 內海報；人工目視，Owner 12-04 發現並批准）",
+          "evidence_url": "https://www.choihung.edu.hk/CustomPage/340/2627%20Open%20Day.jpg",
+          "confidence": "high",
+          "event_id": "35-2027_28-info_day-001",
+          "extracted_at": "2026-12-04T00:20:23Z"
         }
       ],
       "banding_tier": "Band 2"
