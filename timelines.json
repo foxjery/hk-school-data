@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-04T00:22:14Z",
+  "updated_at": "2026-12-04T00:48:53Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -17647,6 +17647,18 @@
           "extracted_at": "2026-11-15",
           "date_end": null,
           "evidence_url": "https://www.hkmadavidli.edu.hk/admission/s1_admission/"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-11-11",
+          "date_end": null,
+          "label": "2026 DLKP 中一入學簡介會（Admission Talk 2026）錄屏回播；影片 2026-11-11 發布",
+          "academic_year": "2027-28",
+          "source_text": "首頁彈窗「Admission Talk 2026 (Video)」連結 YouTube《2026 DLKP Admission Talk》（https://www.youtube.com/watch?v=rhxofzPedwI）；YouTube 發布時間 2026-11-11（HKT），影片為錄屏回播，非現場活動；原場日期未標。（人工目視，Owner 12-04 發現並批准）",
+          "evidence_url": "https://www.hkmadavidli.edu.hk/",
+          "confidence": "high",
+          "event_id": "367-2027_28-info_day-001",
+          "extracted_at": "2026-12-04T00:48:53Z"
         }
       ],
       "self_healing_active": false
@@ -29157,6 +29169,18 @@
           "academic_year": "2027-28",
           "extracted_at": "2026-11-15",
           "event_id": "403-2027_28-result-001"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-12",
+          "date_end": null,
+          "label": "升中資訊日暨多元學習體驗日 2026（10:00–12:30；升中家長講座、小學足球／排球邀請賽、攤位遊戲、校園導覽；對象小四至小六學生及家長；掃 QR 報名）",
+          "academic_year": "2027-28",
+          "source_text": "升中資訊日 暨 多元學習體驗日 2026\n日期：2026年12月12日 (星期六)\n時間：上午10:00-下午12:30\n對象：小四至小六學生及家長\n活動：升中家長講座、小學足球邀請賽、小學排球邀請賽、大量攤位遊戲、校園導覽\n網上報名（QR CODE）\n（圖片來源：首頁輪播 banner；人工目視，Owner 12-04 發現並批准）",
+          "evidence_url": "https://www.cccss.edu.hk/uploads/topBanner/files/%E5%8D%87%E4%B8%AD%E5%B7%A5%E4%BD%9C%E5%8D%80%E5%9F%9F%201%402x.png",
+          "confidence": "high",
+          "event_id": "403-2027_28-info_day-001",
+          "extracted_at": "2026-12-04T00:48:53Z"
         }
       ],
       "banding_tier": "Band 3"
