@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-04T00:20:23Z",
+  "updated_at": "2026-12-04T00:22:14Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -608,6 +608,18 @@
           "confidence": "high",
           "event_id": "28-2027_28-interview-001",
           "extracted_at": "2026-11-16"
+        },
+        {
+          "type": "application_open",
+          "date": "2026-10-27",
+          "date_end": null,
+          "label": "2027-28中一入學網上申請開始（直資；下午2時開放，11月20日下午4時截止）",
+          "academic_year": "2027-28",
+          "source_text": "申請日期：\n2026年10月27日(下午2時) 至2026年11月20日\n(下午4時)",
+          "evidence_url": "https://www.evangel.edu.hk/admission2728_s1_chi.html",
+          "confidence": "high",
+          "event_id": "28-2027_28-application_open-001",
+          "extracted_at": "2026-12-04T00:22:14Z"
         }
       ],
       "self_healing_active": false
@@ -17831,6 +17843,18 @@
           "confidence": "high",
           "event_id": "371-2027_28-result-001",
           "extracted_at": "2026-11-24T11:14:03Z"
+        },
+        {
+          "type": "application_deadline",
+          "date": "2026-11-12",
+          "date_end": null,
+          "label": "2027-28中一入學申請截止（上午9時）",
+          "academic_year": "2027-28",
+          "source_text": "9:00 a.m. 13 Oct 2026 to 9:00 a.m. 12 Nov 2026",
+          "evidence_url": "https://www.logos.edu.hk/en/admission_information",
+          "confidence": "high",
+          "event_id": "371-2027_28-application_deadline-001",
+          "extracted_at": "2026-12-04T00:22:14Z"
         }
       ],
       "self_healing_active": false
@@ -18179,6 +18203,18 @@
           "extracted_at": "2026-11-15",
           "date_end": null,
           "evidence_url": "https://www.puiching.edu.hk/tc/f1"
+        },
+        {
+          "type": "result",
+          "date": "2027-03-31",
+          "date_end": null,
+          "label": "通知中一自行分配學位正取學生（書面及電話）",
+          "academic_year": "2027-28",
+          "source_text": "本校將於2027年3月31日以書面及電話通知成功申請人的家長，其子女已被納入自行分配學位正取學生名單。",
+          "evidence_url": "https://www.puiching.edu.hk/tc/f1",
+          "confidence": "high",
+          "event_id": "379-2027_28-result-001",
+          "extracted_at": "2026-12-04T00:22:14Z"
         }
       ],
       "self_healing_active": false
@@ -30373,6 +30409,18 @@
           "confidence": "high",
           "event_id": "184-2027_28-interview-001",
           "extracted_at": "2026-11-10T16:00:00"
+        },
+        {
+          "type": "application_deadline",
+          "date": "2027-01-18",
+          "date_end": null,
+          "label": "中一自行分配學位申請截止（1月4日至18日）",
+          "academic_year": "2027-28",
+          "source_text": "報名日期：2027年1月4日至1月18日",
+          "evidence_url": "https://www.lstwcm.edu.hk/admission",
+          "confidence": "high",
+          "event_id": "184-2027_28-application_deadline-001",
+          "extracted_at": "2026-12-04T00:22:14Z"
         }
       ],
       "banding_tier": "Band 3"
@@ -33123,6 +33171,18 @@
           "confidence": "medium",
           "event_id": "39-2026_27-result-001",
           "extracted_at": "2026-10-29T17:00:00"
+        },
+        {
+          "type": "application_deadline",
+          "date": "2027-01-18",
+          "date_end": null,
+          "label": "中一自行分配學位申請截止（1月4日至18日）",
+          "academic_year": "2027-28",
+          "source_text": "1. 申請日期：2027年1月4日 至 2027年1月18日",
+          "evidence_url": "https://cmass.edu.hk/%e5%85%a5%e5%ad%b8%e7%94%b3%e8%ab%8b/",
+          "confidence": "high",
+          "event_id": "39-2027_28-application_deadline-001",
+          "extracted_at": "2026-12-04T00:22:14Z"
         }
       ]
     },
@@ -36221,15 +36281,15 @@
       "events": [
         {
           "type": "application_deadline",
-          "date": "2027-01-04",
-          "date_end": "2027-01-18",
-          "label": "中一自行分配學位申請期",
+          "date": "2027-01-18",
+          "date_end": null,
+          "label": "中一自行分配學位申請截止（1月4日至18日）",
           "academic_year": "2027-28",
           "source_text": "1. 接受申請日期：2027 年 1 月 4 日（星期一）至 2027 年 1 月 18 日（星期一）。",
           "evidence_url": "https://www.ychlpyss.edu.hk/~lpy/form1/s1dpnotes2728.pdf",
           "confidence": "high",
           "event_id": "254-2027_28-application_deadline-001",
-          "extracted_at": "2026-11-24T12:47:44Z"
+          "extracted_at": "2026-12-04T00:22:14Z"
         },
         {
           "type": "interview",
@@ -36254,6 +36314,18 @@
           "confidence": "high",
           "event_id": "254-2027_28-result-001",
           "extracted_at": "2026-12-03T09:05:40Z"
+        },
+        {
+          "type": "application_open",
+          "date": "2027-01-04",
+          "date_end": "2027-01-18",
+          "label": "中一自行分配學位申請開始（1月4日至18日）",
+          "academic_year": "2027-28",
+          "source_text": "接受申請日期：2027 年 1 月 4 日（星期一）至 2027 年 1 月 18 日（星期一）",
+          "evidence_url": "https://www.ychlpyss.edu.hk/~lpy/form1/s1dpnotes2728.pdf",
+          "confidence": "high",
+          "event_id": "254-2027_28-application_open-001",
+          "extracted_at": "2026-12-04T00:22:14Z"
         }
       ]
     },
