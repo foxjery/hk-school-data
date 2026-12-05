@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-05T02:55:15Z",
+ "updated_at": "2026-12-05T04:09:27Z",
  "note": "F13 遠端修正增量（3.12）。corrections=存量連結修正(原 LinkCorrection)；backfills=老用戶補掛(原 MonitorURLBackfill)；demotes=URL 替換/退役。updated_at 用 UTC ISO8601，推送紀律見 docs/監控三層自動化設計書.md §3.1。",
  "corrections": [
   {
@@ -896,6 +896,11 @@
    "school": "113",
    "url": "http://sunfc.edu.hk/zh_tw/site/view?name=%E6%A0%A1%E6%9B%86%E8%A1%A8",
    "label": "港九街坊婦女會孫方中書院監控頁（SAI 雙軌補掛 2026-12-05，線下合併收口）"
+  },
+  {
+   "school": "418",
+   "url": "https://admission.yingwa.edu.hk/event/3067",
+   "label": "英華書院監控頁（Application for S1 Places 2027-2028，C-190）"
   }
  ],
  "demotes": [
@@ -1278,6 +1283,11 @@
    "school": "346",
    "url": "https://www.tmcss.edu.hk/",
    "reason": "2026-11-29 R-004 處置：首頁僅 meta refresh，與招生頁重複"
+  },
+  {
+   "school": "418",
+   "url": "https://admission.yingwa.edu.hk/event/3060?lang=zh",
+   "reason": "2026-12-05 C-190：港網 302→首頁，2025-26 舊事件頁已死；現行 event/3067"
   }
  ],
  "seeds": [
