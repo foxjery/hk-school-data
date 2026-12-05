@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-04T00:48:53Z",
+  "updated_at": "2026-12-05T03:01:42Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -8028,18 +8028,6 @@
           "confidence": "high",
           "event_id": "148-2026_27-interview-001",
           "extracted_at": "2026-04-30T15:34:30"
-        },
-        {
-          "academic_year": "2026-27",
-          "type": "notice",
-          "date": "2026-03-13",
-          "date_end": null,
-          "label": "中一入學面試事假申請截止時間",
-          "confidence": "single_source",
-          "event_id": "148-2026-27-application_deadline-001",
-          "confidence_flags": [
-            "legacy_seeded"
-          ]
         },
         {
           "type": "notice",
