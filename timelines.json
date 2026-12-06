@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-05T03:01:42Z",
+  "updated_at": "2026-12-06T03:02:00Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -37645,6 +37645,90 @@
           "confidence": "high",
           "event_id": "337-2027_28-result-002",
           "extracted_at": "2026-11-25T12:16:00Z"
+        }
+      ]
+    },
+    "118": {
+      "name": "觀塘功樂官立中學",
+      "events": [
+        {
+          "type": "application_open",
+          "date": "2026-12-18",
+          "date_end": null,
+          "label": "中一自行分配學位申請表開始派發（正門派發，亦可網上下載）",
+          "academic_year": "2027-28",
+          "source_text": "校網 PDF《2027-2028 中一自行分配學位申請辦法及須知》（雲端 2026-12-06 下載原文逐字核對）：「申請表將於 2026 年 12 月 18 日起在本校正門派發。家長亦可於本校網頁 www.ktklgss.edu.hk 下載。」 https://www.ktklgss.edu.hk/it-school/php/webcms/public/index.php3?refid=2753&mode=published&lang=zh",
+          "evidence_url": "https://www.ktklgss.edu.hk/it-school/php/webcms/public/index.php3?refid=2753&mode=published&lang=zh",
+          "confidence": "high",
+          "event_id": "118-2027_28-application_open-001",
+          "extracted_at": "2026-12-06T02:57:30"
+        },
+        {
+          "type": "application_deadline",
+          "date": "2027-01-04",
+          "date_end": "2027-01-18",
+          "label": "中一自行分配學位申請期（學額 30 個）",
+          "academic_year": "2027-28",
+          "source_text": "校網 PDF《2027-2028 中一自行分配學位申請辦法及須知》（雲端 2026-12-06 下載原文逐字核對）：「遞交申請表日期： 2027 年 1 月 4 日至 2027 年 1 月 18 日（逾期恕不受理）」 https://www.ktklgss.edu.hk/it-school/php/webcms/public/index.php3?refid=2753&mode=published&lang=zh",
+          "evidence_url": "https://www.ktklgss.edu.hk/it-school/php/webcms/public/index.php3?refid=2753&mode=published&lang=zh",
+          "confidence": "high",
+          "event_id": "118-2027_28-application_deadline-001",
+          "extracted_at": "2026-12-06T02:57:30"
+        },
+        {
+          "type": "interview",
+          "date": "2027-02-27",
+          "date_end": null,
+          "label": "中一自行分配學位面試（面試時間以書面及電話通知）",
+          "academic_year": "2027-28",
+          "source_text": "校網 PDF《2027-2028 中一自行分配學位申請辦法及須知》（雲端 2026-12-06 下載原文逐字核對）：「面試日期已訂於 2027 年 2 月 27 日，面試時間將以書面及電話通知，所有申請人將會獲邀面見。」 https://www.ktklgss.edu.hk/it-school/php/webcms/public/index.php3?refid=2753&mode=published&lang=zh",
+          "evidence_url": "https://www.ktklgss.edu.hk/it-school/php/webcms/public/index.php3?refid=2753&mode=published&lang=zh",
+          "confidence": "high",
+          "event_id": "118-2027_28-interview-001",
+          "extracted_at": "2026-12-06T02:57:30"
+        },
+        {
+          "type": "result",
+          "date": "2027-03-31",
+          "date_end": null,
+          "label": "中一自行分配學位正取學生通知（書面及電話）",
+          "academic_year": "2027-28",
+          "source_text": "校網 PDF《2027-2028 中一自行分配學位申請辦法及須知》（雲端 2026-12-06 下載原文逐字核對）：「本校自行分配學位數目為 30 人，所有正取學生的家長會在 2027 年 3 月 31 日收到書面及電話通知。」 https://www.ktklgss.edu.hk/it-school/php/webcms/public/index.php3?refid=2753&mode=published&lang=zh",
+          "evidence_url": "https://www.ktklgss.edu.hk/it-school/php/webcms/public/index.php3?refid=2753&mode=published&lang=zh",
+          "confidence": "high",
+          "event_id": "118-2027_28-result-001",
+          "extracted_at": "2026-12-06T02:57:30"
+        },
+        {
+          "type": "result",
+          "date": "2027-07-06",
+          "date_end": null,
+          "label": "中一派位結果公佈（自行分配學位及統一派位）",
+          "academic_year": "2027-28",
+          "source_text": "校網 PDF《2027-2028 中一自行分配學位申請辦法及須知》（雲端 2026-12-06 下載原文逐字核對）：「派位結果將於 2027 年 7 月 6 日經中學學位分配結果公布。」 https://www.ktklgss.edu.hk/it-school/php/webcms/public/index.php3?refid=2753&mode=published&lang=zh",
+          "evidence_url": "https://www.ktklgss.edu.hk/it-school/php/webcms/public/index.php3?refid=2753&mode=published&lang=zh",
+          "confidence": "high",
+          "event_id": "118-2027_28-result-002",
+          "extracted_at": "2026-12-06T02:57:30"
+        }
+      ],
+      "banding_tier": "Band 3"
+    },
+    "38": {
+      "name": "廠商會蔡章閣中學",
+      "banding_tier": "Band 3",
+      "events": [
+        {
+          "type": "info_day",
+          "date": "2026-11-21",
+          "date_end": null,
+          "label": "開放日（9:00AM–4:00PM；足球挑戰、STEAM 工作坊、才藝表演、數理遊蹤、攤位及展覽）",
+          "academic_year": "2027-28",
+          "source_text": "廠商會蔡章閣中學 CMA Choi Cheung Kok Secondary School 開放日 CMACCK Open Day 9:00AM - 4:00PM 2026-11-21（校網 content.php?wid=255 開放日頁海報）\n人工目視，Owner 2026-12-06 確認為中一入學相關並批准入庫",
+          "evidence_url": "https://www.cmacck.edu.hk/attachment/upload/files/openday/2026opendayposter.jpg",
+          "confidence": "medium",
+          "event_id": "38-2027_28-info_day-001",
+          "extracted_at": "2026-12-06T03:02:00"
         }
       ]
     }
