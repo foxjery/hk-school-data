@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-06T03:02:00Z",
+  "updated_at": "2026-12-10T23:52:19Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -29825,6 +29825,78 @@
           "confidence": "high",
           "event_id": "80-2026_27-result-006",
           "extracted_at": "2026-10-25T11:34:12"
+        },
+        {
+          "academic_year": "2027-28",
+          "type": "application_open",
+          "date": "2027-01-04",
+          "date_end": "2027-01-18",
+          "label": "中一自行分配學位申請期（2027-28；學額 47；親身遞交 17:00 前／電子平台 23:59 前）",
+          "source_text": "《Application for S.1 Discretionary Places 2027-2028 Guidelines》（英文版入學申請頁直鏈 PDF，2026-12-09 發布，文字層逐字）：「Application Period from 4 January, 2027 (Monday) to 18 January, 2027 (Monday) (Submission in person must before 17:00. The application through the “SSPA e-Platform” must be submitted before 23:59 Hong Kong Time.)」「The number of Secondary 1 Discretionary Places of Tung Chung Catholic School (“TCCS”) available for application for the academic year 2027-2028 is 47.」 https://secondary.tccs.edu.hk/sites/default/files/download/Application%20for%20S.1%20Discretionary%20Places%20Guidelines%20and%20Application%20Form_20261209.pdf",
+          "evidence_url": "https://secondary.tccs.edu.hk/sites/default/files/download/Application%20for%20S.1%20Discretionary%20Places%20Guidelines%20and%20Application%20Form_20261209.pdf",
+          "confidence": "high",
+          "event_id": "80-2027_28-application_open-001",
+          "extracted_at": "2026-12-11T07:52:19"
+        },
+        {
+          "academic_year": "2027-28",
+          "type": "application_deadline",
+          "date": "2027-01-18",
+          "date_end": null,
+          "label": "中一自行分配學位申請截止（親身 17:00／電子平台 23:59）",
+          "source_text": "《Application for S.1 Discretionary Places 2027-2028 Guidelines》（英文版入學申請頁直鏈 PDF，2026-12-09 發布，文字層逐字）：「Application Period from 4 January, 2027 (Monday) to 18 January, 2027 (Monday) (Submission in person must before 17:00. The application through the “SSPA e-Platform” must be submitted before 23:59 Hong Kong Time.)」 https://secondary.tccs.edu.hk/sites/default/files/download/Application%20for%20S.1%20Discretionary%20Places%20Guidelines%20and%20Application%20Form_20261209.pdf",
+          "evidence_url": "https://secondary.tccs.edu.hk/sites/default/files/download/Application%20for%20S.1%20Discretionary%20Places%20Guidelines%20and%20Application%20Form_20261209.pdf",
+          "confidence": "high",
+          "event_id": "80-2027_28-application_deadline-001",
+          "extracted_at": "2026-12-11T07:52:19"
+        },
+        {
+          "academic_year": "2027-28",
+          "type": "interview",
+          "date": "2027-03-06",
+          "date_end": null,
+          "label": "中一自行分配學位面試（所有申請人獲邀；缺席不另安排補考）",
+          "source_text": "《Application for S.1 Discretionary Places 2027-2028 Guidelines》（英文版入學申請頁直鏈 PDF，2026-12-09 發布，文字層逐字）：「All candidates will be invited to an interview on 6 March, 2027 (Saturday). Absentees will not be considered. No make-up interviews will be arranged.」 https://secondary.tccs.edu.hk/sites/default/files/download/Application%20for%20S.1%20Discretionary%20Places%20Guidelines%20and%20Application%20Form_20261209.pdf",
+          "evidence_url": "https://secondary.tccs.edu.hk/sites/default/files/download/Application%20for%20S.1%20Discretionary%20Places%20Guidelines%20and%20Application%20Form_20261209.pdf",
+          "confidence": "high",
+          "event_id": "80-2027_28-interview-001",
+          "extracted_at": "2026-12-11T07:52:19"
+        },
+        {
+          "academic_year": "2027-28",
+          "type": "result",
+          "date": "2027-03-31",
+          "date_end": null,
+          "label": "通知自行分配學位正取學生（電話及電郵）",
+          "source_text": "《Application for S.1 Discretionary Places 2027-2028 Guidelines》（英文版入學申請頁直鏈 PDF，2026-12-09 發布，文字層逐字）：「The school will notify parents of successful applicants of their inclusion in the Successful Lists for Discretionary Places by phone and e-mail on 31 March, 2027 (Wednesday).」 https://secondary.tccs.edu.hk/sites/default/files/download/Application%20for%20S.1%20Discretionary%20Places%20Guidelines%20and%20Application%20Form_20261209.pdf",
+          "evidence_url": "https://secondary.tccs.edu.hk/sites/default/files/download/Application%20for%20S.1%20Discretionary%20Places%20Guidelines%20and%20Application%20Form_20261209.pdf",
+          "confidence": "high",
+          "event_id": "80-2027_28-result-001",
+          "extracted_at": "2026-12-11T07:52:19"
+        },
+        {
+          "academic_year": "2027-28",
+          "type": "result",
+          "date": "2027-07-06",
+          "date_end": null,
+          "label": "自行分配學位與統一派位結果一併公布",
+          "source_text": "《Application for S.1 Discretionary Places 2027-2028 Guidelines》（英文版入學申請頁直鏈 PDF，2026-12-09 發布，文字層逐字）：「The results of the Secondary 1 Discretionary Places application and Central Allocation will be released at the same time on 6 July, 2027 (Tuesday).」 https://secondary.tccs.edu.hk/sites/default/files/download/Application%20for%20S.1%20Discretionary%20Places%20Guidelines%20and%20Application%20Form_20261209.pdf",
+          "evidence_url": "https://secondary.tccs.edu.hk/sites/default/files/download/Application%20for%20S.1%20Discretionary%20Places%20Guidelines%20and%20Application%20Form_20261209.pdf",
+          "confidence": "high",
+          "event_id": "80-2027_28-result-002",
+          "extracted_at": "2026-12-11T07:52:19"
+        },
+        {
+          "academic_year": "2027-28",
+          "type": "registration",
+          "date": "2027-07-08",
+          "date_end": "2027-07-09",
+          "label": "中一註冊（獲派中學；7月8-9日）",
+          "source_text": "《Application for S.1 Discretionary Places 2027-2028 Guidelines》（英文版入學申請頁直鏈 PDF，2026-12-09 發布，文字層逐字）：「The students register with the secondary school allocated on 8th and 9th July, 2027. (Thursday and Friday).」 https://secondary.tccs.edu.hk/sites/default/files/download/Application%20for%20S.1%20Discretionary%20Places%20Guidelines%20and%20Application%20Form_20261209.pdf",
+          "evidence_url": "https://secondary.tccs.edu.hk/sites/default/files/download/Application%20for%20S.1%20Discretionary%20Places%20Guidelines%20and%20Application%20Form_20261209.pdf",
+          "confidence": "high",
+          "event_id": "80-2027_28-registration-001",
+          "extracted_at": "2026-12-11T07:52:19"
         }
       ],
       "self_healing_active": false
