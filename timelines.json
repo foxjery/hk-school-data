@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-10T23:52:19Z",
+  "updated_at": "2026-12-14T02:32:53Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -15618,6 +15618,54 @@
           "confidence": "high",
           "event_id": "274-2027_28-info_day-001",
           "extracted_at": "2026-12-03T00:51:43"
+        },
+        {
+          "type": "interview",
+          "date": "2027-03-14",
+          "date_end": null,
+          "label": "中一自行分配學位面試（獲邀者）",
+          "academic_year": "2027-28",
+          "source_text": "Selected applicants will receive a letter of invitation by 8 March 2027 (Monday) to attend an interview on 14 March 2027 (Sunday).",
+          "evidence_url": "http://www.spss.edu.hk/aboutus/S1DPApplicationForm_2728.pdf",
+          "confidence": "high",
+          "event_id": "274-2027_28-interview-001",
+          "extracted_at": "2026-12-14T02:31:10Z"
+        },
+        {
+          "type": "result",
+          "date": "2027-03-31",
+          "date_end": null,
+          "label": "通知自行分配學位正取學生（信件及電話）",
+          "academic_year": "2027-28",
+          "source_text": "Parents of successful applicants will be notified of their children’s inclusion in the Successful Lists for Discretionary Places by letter and phone on 31 March 2027 (Wednesday).",
+          "evidence_url": "http://www.spss.edu.hk/aboutus/S1DPApplicationForm_2728.pdf",
+          "confidence": "high",
+          "event_id": "274-2027_28-result-001",
+          "extracted_at": "2026-12-14T02:31:10Z"
+        },
+        {
+          "type": "result",
+          "date": "2027-07-06",
+          "date_end": null,
+          "label": "自行分配學位與統一派位結果一併公布",
+          "academic_year": "2027-28",
+          "source_text": "Allocation result on 6 July 2027 (Tuesday).",
+          "evidence_url": "http://www.spss.edu.hk/aboutus/S1DPApplicationForm_2728.pdf",
+          "confidence": "high",
+          "event_id": "274-2027_28-result-002",
+          "extracted_at": "2026-12-14T02:31:10Z"
+        },
+        {
+          "type": "registration",
+          "date": "2027-07-08",
+          "date_end": "2027-07-09",
+          "label": "中一註冊（7月8-9日）",
+          "academic_year": "2027-28",
+          "source_text": "S1 Registration 8 - 9 July 2027",
+          "evidence_url": "http://www.spss.edu.hk/",
+          "confidence": "high",
+          "event_id": "274-2027_28-registration-001",
+          "extracted_at": "2026-12-14T02:31:10Z"
         }
       ],
       "self_healing_active": false
@@ -28588,6 +28636,66 @@
           "confidence": "single_source",
           "event_id": "441-2026_27-application_deadline-001",
           "extracted_at": "2026-07-19"
+        },
+        {
+          "type": "application_open",
+          "date": "2027-01-04",
+          "date_end": null,
+          "label": "中一自行分配學位申請期（2027-28；學額 40）",
+          "academic_year": "2027-28",
+          "source_text": "(一) 報名日期： 04/01/2027（星期一）至 18/01/2027（星期一）",
+          "evidence_url": "https://www.ccckeito.edu.hk/admission/",
+          "confidence": "high",
+          "event_id": "441-2027_28-application_open-001",
+          "extracted_at": "2026-12-14T02:31:10Z"
+        },
+        {
+          "type": "application_deadline",
+          "date": "2027-01-18",
+          "date_end": null,
+          "label": "中一自行分配學位申請截止",
+          "academic_year": "2027-28",
+          "source_text": "(一) 報名日期： 04/01/2027（星期一）至 18/01/2027（星期一）",
+          "evidence_url": "https://www.ccckeito.edu.hk/admission/",
+          "confidence": "high",
+          "event_id": "441-2027_28-application_deadline-001",
+          "extracted_at": "2026-12-14T02:31:10Z"
+        },
+        {
+          "type": "interview",
+          "date": "2027-03-14",
+          "date_end": null,
+          "label": "中一自行分配學位面試",
+          "academic_year": "2027-28",
+          "source_text": "(六) 面試日期： 2027年3月14日（星期日）",
+          "evidence_url": "https://www.ccckeito.edu.hk/admission/",
+          "confidence": "high",
+          "event_id": "441-2027_28-interview-001",
+          "extracted_at": "2026-12-14T02:31:10Z"
+        },
+        {
+          "type": "result",
+          "date": "2027-03-31",
+          "date_end": null,
+          "label": "通知自行分配學位正取學生（電話及郵寄）",
+          "academic_year": "2027-28",
+          "source_text": "獲納入本校《自行分配學位 正取學生 》將於2027年3月31日以電話及郵寄方式通知。",
+          "evidence_url": "https://www.ccckeito.edu.hk/admission/",
+          "confidence": "high",
+          "event_id": "441-2027_28-result-001",
+          "extracted_at": "2026-12-14T02:31:10Z"
+        },
+        {
+          "type": "result",
+          "date": "2027-07-06",
+          "date_end": null,
+          "label": "自行分配學位與統一派位結果一併公布",
+          "academic_year": "2027-28",
+          "source_text": "最終獲派結果將於2027年7月6日與統一派位結果一併公布",
+          "evidence_url": "https://www.ccckeito.edu.hk/admission/",
+          "confidence": "high",
+          "event_id": "441-2027_28-result-002",
+          "extracted_at": "2026-12-14T02:31:10Z"
         }
       ],
       "banding_tier": "Band 2"
@@ -37801,6 +37909,74 @@
           "confidence": "medium",
           "event_id": "38-2027_28-info_day-001",
           "extracted_at": "2026-12-06T03:02:00"
+        }
+      ]
+    },
+    "214": {
+      "name": "瑪利諾中學",
+      "school_type": "資助",
+      "banding_tier": "Band 3",
+      "self_healing_active": false,
+      "events": [
+        {
+          "type": "application_open",
+          "date": "2027-01-04",
+          "date_end": null,
+          "label": "中一自行分配學位申請期（2027-28；學額 40）",
+          "academic_year": "2027-28",
+          "source_text": "二零二七年一月四日 (一) 至一月十八日 (一)",
+          "evidence_url": "https://www.maryknoll.edu.hk/attachment/news/1793149691sFHS1.pdf",
+          "confidence": "high",
+          "event_id": "214-2027_28-application_open-001",
+          "extracted_at": "2026-12-14T02:32:53Z"
+        },
+        {
+          "type": "application_deadline",
+          "date": "2027-01-18",
+          "date_end": null,
+          "label": "中一自行分配學位申請截止",
+          "academic_year": "2027-28",
+          "source_text": "二零二七年一月四日 (一) 至一月十八日 (一)",
+          "evidence_url": "https://www.maryknoll.edu.hk/attachment/news/1793149691sFHS1.pdf",
+          "confidence": "high",
+          "event_id": "214-2027_28-application_deadline-001",
+          "extracted_at": "2026-12-14T02:32:53Z"
+        },
+        {
+          "type": "interview",
+          "date": "2027-02-27",
+          "date_end": null,
+          "label": "中一自行分配學位首輪面試",
+          "academic_year": "2027-28",
+          "source_text": "首輪面試日期：二零二七年二月廿七日 (六)",
+          "evidence_url": "https://www.maryknoll.edu.hk/attachment/news/1793149691sFHS1.pdf",
+          "confidence": "high",
+          "event_id": "214-2027_28-interview-001",
+          "extracted_at": "2026-12-14T02:32:53Z"
+        },
+        {
+          "type": "interview",
+          "date": "2027-03-06",
+          "date_end": null,
+          "label": "中一自行分配學位次輪面試（部份申請者）",
+          "academic_year": "2027-28",
+          "source_text": "次輪面試日期(部份申請者)：二零二七年三月六日 (六)",
+          "evidence_url": "https://www.maryknoll.edu.hk/attachment/news/1793149691sFHS1.pdf",
+          "confidence": "high",
+          "event_id": "214-2027_28-interview-002",
+          "extracted_at": "2026-12-14T02:32:53Z"
+        },
+        {
+          "type": "result",
+          "date": "2027-03-31",
+          "date_end": null,
+          "label": "通知自行分配學位正取學生（書面及電話）",
+          "academic_year": "2027-28",
+          "source_text": "申請結果學校將於二零二七年三月三十一日 (三) 透過書面及電話通知所有正取學的家長",
+          "evidence_url": "https://www.maryknoll.edu.hk/attachment/news/1793149691sFHS1.pdf",
+          "confidence": "high",
+          "event_id": "214-2027_28-result-001",
+          "extracted_at": "2026-12-14T02:32:53Z"
         }
       ]
     }
