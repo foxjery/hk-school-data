@@ -1,0 +1,3098 @@
+{
+ "count": 441,
+ "edition": "ssp2026",
+ "generated_at": "2026-12-16T02:20:57Z",
+ "schools": {
+  "10": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "100": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh",
+   "sspa": true
+  },
+  "101": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "102": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "103": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "104": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "105": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "106": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "107": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "en",
+   "sspa": true
+  },
+  "108": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "en",
+   "science": "en+class",
+   "sspa": true
+  },
+  "109": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "110": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "112": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "113": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "en",
+   "sspa": true
+  },
+  "114": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "115": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "116": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "117": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "118": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "119": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "12": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "120": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "121": {
+   "allEnglish": false,
+   "humanities": "class",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "122": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "123": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "124": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "125": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "126": {
+   "allEnglish": false,
+   "humanities": "en+class",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "127": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en+class",
+   "science": "class",
+   "sspa": true
+  },
+  "128": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "129": {
+   "allEnglish": false,
+   "humanities": "class",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "13": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "130": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "en",
+   "science": "class",
+   "sspa": true
+  },
+  "131": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "132": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "class",
+   "science": "class",
+   "sspa": false
+  },
+  "133": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "134": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "135": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "zh",
+   "science": "class",
+   "sspa": true
+  },
+  "136": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "137": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "138": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "zh+class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "139": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "14": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "140": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "141": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "142": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "143": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "144": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en",
+   "science": "zh",
+   "sspa": true
+  },
+  "145": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "146": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en",
+   "science": "zh",
+   "sspa": true
+  },
+  "147": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh",
+   "sspa": true
+  },
+  "148": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "149": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "15": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "150": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "151": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "152": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "153": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "154": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "155": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "156": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "157": {
+   "allEnglish": false,
+   "humanities": "class",
+   "math": "class",
+   "science": "class",
+   "sspa": false
+  },
+  "158": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en",
+   "science": "class",
+   "sspa": true
+  },
+  "159": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "16": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "160": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "161": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "162": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "163": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "164": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "165": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "zh+class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "166": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "167": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "168": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "class",
+   "science": "en",
+   "sspa": true
+  },
+  "169": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "17": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "en",
+   "note": "非華語學生以英文授課",
+   "science": "en",
+   "sspa": true
+  },
+  "170": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "171": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "172": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "173": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "zh",
+   "science": "class",
+   "sspa": true
+  },
+  "174": {
+   "allEnglish": false,
+   "humanities": "class",
+   "math": "class",
+   "science": "class",
+   "sspa": false
+  },
+  "175": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "en",
+   "sspa": true
+  },
+  "176": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "177": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "178": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "179": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "18": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "180": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "zh+class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "181": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en",
+   "science": "zh",
+   "sspa": true
+  },
+  "182": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "183": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en+zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "184": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "185": {
+   "allEnglish": false,
+   "humanities": "en+zh+class",
+   "math": "en+class",
+   "science": "en+class",
+   "sspa": true
+  },
+  "186": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "zh",
+   "sspa": true
+  },
+  "187": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "188": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en",
+   "science": "en+zh",
+   "sspa": true
+  },
+  "189": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "19": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "190": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "191": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "en",
+   "science": "class",
+   "sspa": true
+  },
+  "192": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "193": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "194": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "195": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "196": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "197": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "198": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "199": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "2": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "20": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "201": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "202": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "203": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "class",
+   "science": "zh",
+   "sspa": true
+  },
+  "204": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en",
+   "science": "en+zh",
+   "sspa": true
+  },
+  "205": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "206": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "207": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "208": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "209": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "21": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "210": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "211": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "212": {
+   "allEnglish": false,
+   "humanities": "class",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "213": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "214": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "216": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "217": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "zh+class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "218": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "class",
+   "science": "en",
+   "sspa": true
+  },
+  "219": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "22": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "220": {},
+  "221": {},
+  "222": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "223": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "note": "非華語學生以英文授課",
+   "science": "zh",
+   "sspa": true
+  },
+  "225": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "226": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "227": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "note": "非華語學生以英文授課",
+   "science": "zh",
+   "sspa": true
+  },
+  "228": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "229": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "23": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "230": {
+   "allEnglish": false,
+   "humanities": "class",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "231": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "232": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "233": {
+   "allEnglish": false,
+   "humanities": "en+zh+class",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "234": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "235": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "236": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "237": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "238": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "zh",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "239": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "24": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "240": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en",
+   "science": "en+class",
+   "sspa": true
+  },
+  "241": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "243": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "244": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "245": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "246": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "247": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "248": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "249": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "25": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "250": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "251": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "252": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en+zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "253": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "zh",
+   "sspa": true
+  },
+  "254": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "255": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "zh+class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "256": {
+   "allEnglish": false,
+   "humanities": "en+class",
+   "math": "en",
+   "science": "class",
+   "sspa": true
+  },
+  "257": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "258": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "259": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh",
+   "sspa": true
+  },
+  "26": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "note": "非華語學生以英文授課",
+   "science": "zh",
+   "sspa": true
+  },
+  "260": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "261": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "262": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "263": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "264": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "265": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "266": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "267": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "268": {
+   "noS1Intake": true,
+   "note": "2027/28 學年不開辦初中課程",
+   "sspa": false
+  },
+  "269": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "27": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "270": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "271": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "272": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "273": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "274": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "275": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "276": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "277": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en+class",
+   "science": "en+class",
+   "sspa": true
+  },
+  "278": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "279": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "28": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "280": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "281": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en+zh",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "282": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "283": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "284": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en+zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "285": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "286": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "287": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "288": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "289": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "29": {
+   "allEnglish": false,
+   "humanities": "class",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "290": {
+   "allEnglish": false,
+   "humanities": "en+zh+class",
+   "math": "en+class",
+   "science": "en",
+   "sspa": true
+  },
+  "291": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "292": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "293": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "294": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "295": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "296": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "297": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "298": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "299": {
+   "allEnglish": false,
+   "humanities": "en",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "3": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "30": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "note": "非華語學生以英文授課",
+   "science": "zh",
+   "sspa": true
+  },
+  "300": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "301": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "302": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "303": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "304": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "305": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "306": {
+   "allEnglish": false,
+   "humanities": "en+class",
+   "math": "class",
+   "science": "en",
+   "sspa": true
+  },
+  "307": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "308": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "309": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "31": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh",
+   "sspa": true
+  },
+  "310": {
+   "allEnglish": false,
+   "humanities": "en+zh+class",
+   "math": "class",
+   "science": "en",
+   "sspa": true
+  },
+  "311": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "312": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "313": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "314": {
+   "allEnglish": false,
+   "humanities": "en",
+   "math": "zh",
+   "science": "en",
+   "sspa": true
+  },
+  "315": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "316": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "note": "非華語學生以英文授課",
+   "science": "class",
+   "sspa": true
+  },
+  "317": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "318": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "319": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "32": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "320": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en+class",
+   "science": "en+class",
+   "sspa": true
+  },
+  "322": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "en",
+   "science": "class",
+   "sspa": true
+  },
+  "323": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "324": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "325": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "326": {
+   "allEnglish": false,
+   "humanities": "class",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "327": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "en+zh",
+   "sspa": true
+  },
+  "328": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "329": {
+   "allEnglish": false,
+   "humanities": "class",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "33": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en",
+   "science": "en+class",
+   "sspa": true
+  },
+  "330": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "331": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "332": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "333": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh",
+   "sspa": true
+  },
+  "334": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "335": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "note": "非華語學生以英文授課",
+   "science": "zh",
+   "sspa": true
+  },
+  "336": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "337": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "338": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "339": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "34": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "340": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "341": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "342": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "343": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "344": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "345": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "346": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "347": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "348": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "349": {
+   "allEnglish": false,
+   "humanities": "class",
+   "math": "en",
+   "science": "class",
+   "sspa": true
+  },
+  "35": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "350": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "351": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "352": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "353": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en",
+   "science": "zh",
+   "sspa": true
+  },
+  "354": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "355": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en",
+   "science": "zh",
+   "sspa": true
+  },
+  "356": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "zh+class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "357": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "358": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "en",
+   "science": "en+class",
+   "sspa": true
+  },
+  "359": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "36": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "360": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "note": "非華語學生以英文授課",
+   "science": "zh",
+   "sspa": true
+  },
+  "361": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "362": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "363": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "364": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "note": "非華語學生以英文授課",
+   "science": "zh",
+   "sspa": true
+  },
+  "365": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh",
+   "sspa": true
+  },
+  "366": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en+class",
+   "science": "en+class",
+   "sspa": true
+  },
+  "367": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "368": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "369": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "37": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "noS1Intake": true,
+   "science": "zh",
+   "sspa": false
+  },
+  "370": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "371": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "372": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "373": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "374": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "375": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "376": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "377": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "378": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "379": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "38": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "note": "非華語學生以英文授課",
+   "science": "zh",
+   "sspa": true
+  },
+  "380": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "381": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en+class",
+   "science": "en+class",
+   "sspa": true
+  },
+  "382": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "383": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "385": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "386": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "387": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": false
+  },
+  "388": {
+   "allEnglish": false,
+   "humanities": "class",
+   "math": "class",
+   "science": "en",
+   "sspa": true
+  },
+  "389": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "39": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "390": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "391": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "392": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "393": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en+class",
+   "science": "zh",
+   "sspa": true
+  },
+  "394": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh",
+   "sspa": true
+  },
+  "395": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "396": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "zh+class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "397": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "zh",
+   "science": "en",
+   "sspa": true
+  },
+  "398": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "399": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "4": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "40": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "400": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "401": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "402": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "403": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "404": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "405": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "406": {
+   "allEnglish": false,
+   "humanities": "en+class",
+   "math": "class",
+   "science": "en",
+   "sspa": true
+  },
+  "407": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh",
+   "sspa": true
+  },
+  "408": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "zh",
+   "sspa": true
+  },
+  "409": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "en",
+   "sspa": true
+  },
+  "41": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "410": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "411": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "412": {
+   "allEnglish": false,
+   "humanities": "en+zh+class",
+   "math": "en+class",
+   "science": "en",
+   "sspa": true
+  },
+  "413": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "414": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "note": "非華語學生以英文授課",
+   "science": "zh",
+   "sspa": true
+  },
+  "415": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "416": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "note": "非華語學生以英文授課",
+   "science": "zh",
+   "sspa": true
+  },
+  "417": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "418": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "419": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "420": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "421": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "note": "非華語學生以英文授課",
+   "science": "class",
+   "sspa": true
+  },
+  "422": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "423": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "en",
+   "science": "en+class",
+   "sspa": true
+  },
+  "424": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "425": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "426": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "427": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "428": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "429": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "430": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "431": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "432": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "433": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en",
+   "science": "en+zh",
+   "sspa": true
+  },
+  "434": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "class",
+   "science": "en+class",
+   "sspa": true
+  },
+  "435": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "436": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "437": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "438": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "439": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "note": "非華語學生以英文授課",
+   "science": "zh",
+   "sspa": true
+  },
+  "44": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "440": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "441": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "442": {
+   "allEnglish": false,
+   "humanities": "class",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "443": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "444": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "445": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "446": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "447": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "448": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "449": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "45": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "en",
+   "science": "class",
+   "sspa": true
+  },
+  "450": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "451": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "452": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "453": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "454": {
+   "allEnglish": false,
+   "humanities": "en+class",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "455": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "456": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "457": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "458": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh",
+   "sspa": true
+  },
+  "47": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "48": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "49": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en",
+   "science": "en+zh",
+   "sspa": true
+  },
+  "5": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "50": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "51": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "52": {
+   "allEnglish": false,
+   "humanities": "class",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "53": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "54": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "55": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "56": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "57": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": false
+  },
+  "58": {
+   "allEnglish": false,
+   "humanities": "class",
+   "math": "class",
+   "science": "class",
+   "sspa": false
+  },
+  "59": {
+   "allEnglish": false,
+   "humanities": "class",
+   "math": "class",
+   "science": "class",
+   "sspa": false
+  },
+  "61": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "62": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "63": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "64": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "65": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "66": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "67": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh",
+   "sspa": true
+  },
+  "68": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "69": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "7": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "70": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "71": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "zh",
+   "science": "en+zh",
+   "sspa": true
+  },
+  "72": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "73": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "74": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "75": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "zh",
+   "science": "en",
+   "sspa": true
+  },
+  "76": {
+   "allEnglish": false,
+   "humanities": "en+zh+class",
+   "math": "class",
+   "science": "en",
+   "sspa": true
+  },
+  "77": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "en",
+   "science": "zh",
+   "sspa": true
+  },
+  "78": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "class",
+   "science": "en",
+   "sspa": true
+  },
+  "79": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "8": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "80": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  },
+  "81": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "82": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "83": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "zh",
+   "sspa": true
+  },
+  "84": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "85": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "en",
+   "sspa": true
+  },
+  "86": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "87": {
+   "allEnglish": false,
+   "humanities": "en+zh",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "88": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh+class",
+   "sspa": true
+  },
+  "89": {
+   "allEnglish": false,
+   "humanities": "class",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "9": {
+   "allEnglish": true,
+   "humanities": "en",
+   "math": "en",
+   "science": "en",
+   "sspa": true
+  },
+  "90": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
+   "sspa": true
+  },
+  "92": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "en",
+   "science": "en+class",
+   "sspa": true
+  },
+  "93": {
+   "allEnglish": false,
+   "humanities": "class",
+   "math": "class",
+   "science": "class",
+   "sspa": false
+  },
+  "94": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "zh+class",
+   "science": "zh",
+   "sspa": true
+  },
+  "95": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "note": "非華語學生以英文授課",
+   "science": "class",
+   "sspa": true
+  },
+  "96": {
+   "allEnglish": false,
+   "humanities": "zh+class",
+   "math": "zh",
+   "science": "class",
+   "sspa": true
+  },
+  "99": {
+   "allEnglish": false,
+   "humanities": "zh",
+   "math": "class",
+   "science": "class",
+   "sspa": true
+  }
+ },
+ "source": "《中學概覽》擬開設科目（中一至中三）：以中文／以英文／按班別為教學語言",
+ "version": 1
+}
