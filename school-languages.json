@@ -1,7 +1,7 @@
 {
  "count": 441,
  "edition": "ssp2026",
- "generated_at": "2026-12-16T02:20:57Z",
+ "generated_at": "2026-12-17T01:45:49Z",
  "schools": {
   "10": {
    "allEnglish": false,
@@ -888,9 +888,9 @@
   },
   "217": {
    "allEnglish": false,
-   "humanities": "zh+class",
-   "math": "zh+class",
-   "science": "zh+class",
+   "humanities": "zh",
+   "math": "zh",
+   "science": "zh",
    "sspa": true
   },
   "218": {
@@ -1055,7 +1055,7 @@
    "allEnglish": false,
    "humanities": "zh",
    "math": "en",
-   "science": "en+class",
+   "science": "en",
    "sspa": true
   },
   "241": {
@@ -2179,7 +2179,7 @@
   },
   "388": {
    "allEnglish": false,
-   "humanities": "class",
+   "humanities": "zh+class",
    "math": "class",
    "science": "en",
    "sspa": true
@@ -2292,8 +2292,8 @@
   "401": {
    "allEnglish": false,
    "humanities": "zh",
-   "math": "zh+class",
-   "science": "zh+class",
+   "math": "zh",
+   "science": "zh",
    "sspa": true
   },
   "402": {
@@ -2863,7 +2863,7 @@
   "67": {
    "allEnglish": false,
    "humanities": "zh",
-   "math": "zh+class",
+   "math": "zh",
    "science": "zh",
    "sspa": true
   },
