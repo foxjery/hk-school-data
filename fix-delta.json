@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-11T01:16:34Z",
+ "updated_at": "2026-12-21T06:01:34Z",
  "note": "F13 遠端修正增量（3.12）。corrections=存量連結修正(原 LinkCorrection)；backfills=老用戶補掛(原 MonitorURLBackfill)；demotes=URL 替換/退役。updated_at 用 UTC ISO8601，推送紀律見 docs/監控三層自動化設計書.md §3.1。",
  "corrections": [
   {
@@ -906,6 +906,16 @@
    "school": "80",
    "url": "https://secondary.tccs.edu.hk/en/application-form",
    "label": "東涌天主教 英文版入學申請頁（2027-28 申請辦法；C-209/M-186）"
+  },
+  {
+   "school": "415",
+   "url": "https://qos.edu.hk/tc/webpage.php?cid=271&fid=496&ffid=40",
+   "label": "伊利沙伯中學舊生會中學監控頁（2026 學習生活體驗日暨 27/28 中一入學資訊講座，C-229/M-205）"
+  },
+  {
+   "school": "191",
+   "url": "https://www.lscc.edu.hk/web/content.php?wid=416",
+   "label": "梁式芝書院新招生頁（校網改版後，2027-28 自行分配日程與申請 PDF；T-050/M-205）"
   }
  ],
  "demotes": [

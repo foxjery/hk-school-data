@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-21T05:22:42Z",
+  "updated_at": "2026-12-21T06:01:34Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -16424,7 +16424,7 @@
           "date_end": null,
           "label": "S1 申請開始",
           "source_text": "Applications to our College open on October 10",
-          "evidence_url": "https://www.ssc.edu.hk/en/site/view?name=S1+Admission+Talk",
+          "evidence_url": "https://www.ssc.edu.hk/en/site/view?name=S1+Entry",
           "confidence": "high",
           "event_id": "312-2027_28-application_open-001",
           "extracted_at": "2026-09-30T23:30:00"
@@ -31760,7 +31760,7 @@
           "label": "正取學生將獲書面及電話通知",
           "academic_year": "2027-28",
           "source_text": "Successful S1 DP applicants will be notified by mail and phone\n              31 March 2027\n                                   正取學生將獲書面及電話通知",
-          "evidence_url": "https://www.lscc.edu.hk/tc/subject/admission",
+          "evidence_url": "https://www.lscc.edu.hk/Leung-Shek-Chee-College/attachment/upload/files/Family%20-%20Administration/S1%20Admission%202027_Schedule.pdf",
           "confidence": "high",
           "event_id": "191-2027_28-result-001",
           "extracted_at": "2026-11-29T07:45:11"
