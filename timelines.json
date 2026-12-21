@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-21T06:14:38Z",
+  "updated_at": "2026-12-21T06:20:18Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -38091,6 +38091,30 @@
           "confidence": "high",
           "event_id": "55-2027_28-result-001",
           "extracted_at": "2026-12-21T09:00:00"
+        },
+        {
+          "type": "info_day",
+          "date": "2027-04-16",
+          "date_end": "2027-04-17",
+          "label": "開放日",
+          "academic_year": "2027-28",
+          "source_text": "16-17/4 開放日",
+          "evidence_url": "https://www.tskvgss.edu.hk/sites/default/files/files/06_calendar_2026-2027-_zhong_wen_ban_.pdf",
+          "confidence": "high",
+          "event_id": "55-2027_28-info_day-001",
+          "extracted_at": "2026-12-21T10:00:00"
+        },
+        {
+          "type": "orientation",
+          "date": "2027-07-13",
+          "date_end": null,
+          "label": "中一入學前香港學科測驗",
+          "academic_year": "2027-28",
+          "source_text": "13/7 中一入學前香港學科測驗",
+          "evidence_url": "https://www.tskvgss.edu.hk/sites/default/files/files/06_calendar_2026-2027-_zhong_wen_ban_.pdf",
+          "confidence": "high",
+          "event_id": "55-2027_28-orientation-001",
+          "extracted_at": "2026-12-21T10:00:00"
         }
       ]
     }
