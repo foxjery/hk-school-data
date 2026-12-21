@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-21T06:01:34Z",
+  "updated_at": "2026-12-21T06:14:38Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -38048,6 +38048,49 @@
           "confidence": "high",
           "event_id": "214-2027_28-result-001",
           "extracted_at": "2026-12-14T02:32:53Z"
+        }
+      ]
+    },
+    "55": {
+      "name": "鄧肇堅維多利亞官立中學",
+      "school_type": "官立",
+      "banding_tier": "Band 3",
+      "events": [
+        {
+          "type": "application_open",
+          "date": "2027-01-04",
+          "date_end": "2027-01-18",
+          "label": "中一自行分配學位申請開始",
+          "academic_year": "2027-28",
+          "source_text": "接受申請日期：2027 年 1 月 4 日（星期一）至 1 月 18 日（星期一）(包括首尾兩天)",
+          "evidence_url": "https://www.tskvgss.edu.hk/sites/default/files/zhong_yi_zi_xing_fen_pei_xue_wei_shen_qing_biao_ji_shen_qing_xu_zhi_er_ling_er_qi_nian_jiu_yue_zhong_yi_xin_sheng_shi_yong_2.pdf",
+          "confidence": "high",
+          "event_id": "55-2027_28-application_open-001",
+          "extracted_at": "2026-12-21T09:00:00"
+        },
+        {
+          "type": "application_deadline",
+          "date": "2027-01-18",
+          "date_end": null,
+          "label": "中一自行分配學位申請截止",
+          "academic_year": "2027-28",
+          "source_text": "接受申請日期：2027 年 1 月 4 日（星期一）至 1 月 18 日（星期一）(包括首尾兩天)",
+          "evidence_url": "https://www.tskvgss.edu.hk/sites/default/files/zhong_yi_zi_xing_fen_pei_xue_wei_shen_qing_biao_ji_shen_qing_xu_zhi_er_ling_er_qi_nian_jiu_yue_zhong_yi_xin_sheng_shi_yong_2.pdf",
+          "confidence": "high",
+          "event_id": "55-2027_28-application_deadline-001",
+          "extracted_at": "2026-12-21T09:00:00"
+        },
+        {
+          "type": "result",
+          "date": "2027-03-31",
+          "date_end": null,
+          "label": "中一自行分配學位取錄通知",
+          "academic_year": "2027-28",
+          "source_text": "本校將於 2027 年 3 月 31 日（星期三）以郵寄及電話通知取錄學生",
+          "evidence_url": "https://www.tskvgss.edu.hk/sites/default/files/zhong_yi_zi_xing_fen_pei_xue_wei_shen_qing_biao_ji_shen_qing_xu_zhi_er_ling_er_qi_nian_jiu_yue_zhong_yi_xin_sheng_shi_yong_2.pdf",
+          "confidence": "high",
+          "event_id": "55-2027_28-result-001",
+          "extracted_at": "2026-12-21T09:00:00"
         }
       ]
     }
