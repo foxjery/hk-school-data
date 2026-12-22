@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T06:01:34Z",
+ "updated_at": "2026-12-22T09:26:54Z",
  "note": "F13 遠端修正增量（3.12）。corrections=存量連結修正(原 LinkCorrection)；backfills=老用戶補掛(原 MonitorURLBackfill)；demotes=URL 替換/退役。updated_at 用 UTC ISO8601，推送紀律見 docs/監控三層自動化設計書.md §3.1。",
  "corrections": [
   {
@@ -1464,6 +1464,13 @@
    "link": "https://www.ypicallmc.edu.hk/",
    "deadline": "2026-11-21",
    "note": "校網首頁彈窗＋海報互證：11-21、12-05 兩場，Google 表單報名，無報名截止日；Mac 港網渲染取得（M-088），雲端目視海報核對。Owner 11-16 批推。；標題依種子質量門補「升中」主關鍵詞（Mac 11-16，「資訊日」次關鍵詞須帶共現詞，同 251 先例）"
+  },
+  {
+   "school": "214",
+   "title": "瑪利諾中學 2027-28 中一自行分配學位（1月4日至18日申請；首輪面試2月27日）",
+   "link": "https://www.maryknoll.edu.hk/attachment/news/1793149691sFHS1.pdf",
+   "deadline": "2027-01-18",
+   "note": "校網 2027-28 中一自行分配須知 PDF（申請 2027-01-04 至 01-18；首輪面試 2-27、次輪 3-06 部份申請者；3-31 通知）。大事記已收（T-046）。Owner 2026-12-22 批「補」。"
   }
  ]
 }
