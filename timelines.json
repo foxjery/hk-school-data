@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-21T06:20:18Z",
+  "updated_at": "2026-12-22T09:32:46Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -1661,6 +1661,30 @@
           "confidence": "high",
           "event_id": "132-2027_28-info_day-003",
           "extracted_at": "2026-10-26T10:00:00"
+        },
+        {
+          "type": "info_day",
+          "date": "2027-01-16",
+          "date_end": null,
+          "label": "課程資訊日（14:00）",
+          "academic_year": "2027-28",
+          "source_text": "ADMISSION BRIEFING: INFORMATION DAY 課程資訊日 16/1 SAT 14:00",
+          "evidence_url": "https://www.mkqc.edu.hk/",
+          "confidence": "verified",
+          "event_id": "132-2027_28-info_day-004",
+          "extracted_at": "2026-12-22T09:05:41"
+        },
+        {
+          "type": "info_day",
+          "date": "2027-06-26",
+          "date_end": null,
+          "label": "課程資訊日（14:00）",
+          "academic_year": "2027-28",
+          "source_text": "ADMISSION BRIEFING: INFORMATION DAY 課程資訊日 26/6 SAT 14:00",
+          "evidence_url": "https://www.mkqc.edu.hk/",
+          "confidence": "verified",
+          "event_id": "132-2027_28-info_day-005",
+          "extracted_at": "2026-12-22T09:05:41"
         }
       ],
       "data_gap_reason": "rolling_admission_no_dated_events",
@@ -28298,6 +28322,30 @@
           "confidence": "high",
           "event_id": "85-2027_28-result-001",
           "extracted_at": "2026-10-25T12:24:15"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-03",
+          "date_end": null,
+          "label": "學習特色體驗日（第一場）",
+          "academic_year": "2027-28",
+          "source_text": "學習特色體驗日 12月3日 星期四 09:30-11:30 13:30-15:30",
+          "evidence_url": "https://web2.fkyc.edu.hk/",
+          "confidence": "verified",
+          "event_id": "85-2027_28-info_day-002",
+          "extracted_at": "2026-12-22T09:05:41"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-11",
+          "date_end": null,
+          "label": "學習特色體驗日（第二場）",
+          "academic_year": "2027-28",
+          "source_text": "學習特色體驗日 12月11日 星期五 09:30-11:30 13:30-15:30",
+          "evidence_url": "https://web2.fkyc.edu.hk/",
+          "confidence": "verified",
+          "event_id": "85-2027_28-info_day-003",
+          "extracted_at": "2026-12-22T09:05:41"
         }
       ],
       "banding_tier": "Band 2"
@@ -31243,6 +31291,18 @@
           "confidence": "verified",
           "event_id": "228-2027_28-info_day-001",
           "extracted_at": "2026-09-22T16:43:45"
+        },
+        {
+          "type": "info_day",
+          "date": "2026-12-19",
+          "date_end": null,
+          "label": "CYS全人關愛體驗日（09:00-12:00）",
+          "academic_year": "2027-28",
+          "source_text": "2026年12月19日(六) 9:00 a.m. ~ 12:00 nn.",
+          "evidence_url": "https://www.cys.edu.hk/",
+          "confidence": "verified",
+          "event_id": "228-2027_28-info_day-002",
+          "extracted_at": "2026-12-22T09:05:41"
         }
       ],
       "banding_tier": "Band 3"
@@ -34110,6 +34170,42 @@
           "confidence": "medium",
           "event_id": "259-2025_26-info_day-001",
           "extracted_at": "2026-10-29T17:00:00"
+        },
+        {
+          "type": "info_day",
+          "date": "2027-01-09",
+          "date_end": null,
+          "label": "升中簡介系列四：中英文AI面試工作坊",
+          "academic_year": "2027-28",
+          "source_text": "升中簡介系列四 1月9日（六） 中英文AI面試工作坊",
+          "evidence_url": "https://www.jcmkec.edu.hk/tc/",
+          "confidence": "verified",
+          "event_id": "259-2027_28-info_day-003",
+          "extracted_at": "2026-12-22T09:05:41"
+        },
+        {
+          "type": "info_day",
+          "date": "2027-02-20",
+          "date_end": null,
+          "label": "升中簡介系列五：傳藝揚芳成果匯演暨頒獎禮",
+          "academic_year": "2027-28",
+          "source_text": "升中簡介系列五 2月20日（六） 傳藝揚芳成果匯演暨頒獎禮",
+          "evidence_url": "https://www.jcmkec.edu.hk/tc/",
+          "confidence": "verified",
+          "event_id": "259-2027_28-info_day-004",
+          "extracted_at": "2026-12-22T09:05:41"
+        },
+        {
+          "type": "info_day",
+          "date": "2027-03-20",
+          "date_end": null,
+          "label": "升中簡介系列六：科學實驗探索之旅",
+          "academic_year": "2027-28",
+          "source_text": "升中簡介系列六 3月20日（六） 科學實驗探索之旅",
+          "evidence_url": "https://www.jcmkec.edu.hk/tc/",
+          "confidence": "verified",
+          "event_id": "259-2027_28-info_day-005",
+          "extracted_at": "2026-12-22T09:05:41"
         }
       ]
     },
@@ -36301,6 +36397,18 @@
           "confidence": "high",
           "event_id": "198-2027_28-info_day-001",
           "extracted_at": "2026-12-03T10:19:51Z"
+        },
+        {
+          "type": "info_day",
+          "date": "2027-01-09",
+          "date_end": null,
+          "label": "「預見．中一」跨學科探索日",
+          "academic_year": "2027-28",
+          "source_text": "「預見・中一」跨學科探索日 2027年1月9日",
+          "evidence_url": "https://www.lingnan.edu.hk/tc/",
+          "confidence": "verified",
+          "event_id": "198-2027_28-info_day-002",
+          "extracted_at": "2026-12-22T09:05:41"
         }
       ],
       "banding_tier": "Band 3"
