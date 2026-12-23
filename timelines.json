@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-22T09:32:46Z",
+  "updated_at": "2026-12-23T00:05:41Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -12106,6 +12106,18 @@
           "academic_year": "2027-28",
           "type": "info_day",
           "confidence": "high"
+        },
+        {
+          "type": "info_day",
+          "date": "2027-01-09",
+          "date_end": null,
+          "label": "中一資訊日系列：小六面試技巧工作坊（09:00-12:30）",
+          "academic_year": "2027-28",
+          "source_text": "4. Interview Skills Workshop for P.6 Students",
+          "evidence_url": "https://www.mkpc.edu.hk/information-day-for-s1-admissions/",
+          "confidence": "verified",
+          "event_id": "29-2027_28-info_day-005",
+          "extracted_at": "2026-12-23T00:04:01"
         }
       ],
       "self_healing_active": false
