@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T09:26:54Z",
+ "updated_at": "2026-12-23T00:32:16Z",
  "note": "F13 遠端修正增量（3.12）。corrections=存量連結修正(原 LinkCorrection)；backfills=老用戶補掛(原 MonitorURLBackfill)；demotes=URL 替換/退役。updated_at 用 UTC ISO8601，推送紀律見 docs/監控三層自動化設計書.md §3.1。",
  "corrections": [
   {
@@ -916,6 +916,166 @@
    "school": "191",
    "url": "https://www.lscc.edu.hk/web/content.php?wid=416",
    "label": "梁式芝書院新招生頁（校網改版後，2027-28 自行分配日程與申請 PDF；T-050/M-205）"
+  },
+  {
+   "school": "58",
+   "url": "https://deliahw2.edu.hk/",
+   "label": "地利亞修女紀念學校（協和二中）首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "305",
+   "url": "https://www.olr.edu.hk/",
+   "label": "聖母玫瑰書院首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "149",
+   "url": "https://www.cdgfss.edu.hk/en/",
+   "label": "迦密主恩中學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "298",
+   "url": "https://www.stclare.edu.hk/",
+   "label": "聖嘉勒女書院首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "282",
+   "url": "https://www.skhcyss.edu.hk/",
+   "label": "聖公會陳融中學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "367",
+   "url": "https://www.hkmadavidli.edu.hk/",
+   "label": "香港管理專業協會李國寶中學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "88",
+   "url": "https://www.fk1ss.edu.hk/",
+   "label": "鳳溪第一中學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "100",
+   "url": "https://www.bhscmc.edu.hk/",
+   "label": "佛教孔仙洲紀念中學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "280",
+   "url": "https://www.skhbbss.edu.hk/",
+   "label": "聖公會白約翰會督中學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "35",
+   "url": "https://www.choihung.edu.hk/",
+   "label": "彩虹邨天主教英文中學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "403",
+   "url": "https://www.cccss.edu.hk/",
+   "label": "新界西貢坑口區鄭植之中學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "395",
+   "url": "https://www.ablmcc.edu.hk/",
+   "label": "香港仔浸信會呂明才書院首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "170",
+   "url": "https://www.hodao.edu.hk/",
+   "label": "可道中學（嗇色園主辦）首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "439",
+   "url": "https://ccckws.edu.hk/",
+   "label": "中華基督教會桂華山中學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "404",
+   "url": "https://www.nthyktpdss.edu.hk/tc/",
+   "label": "新界鄉議局大埔區中學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "362",
+   "url": "https://www.ccss.edu.hk/tc/",
+   "label": "香港道教聯合會青松中學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "198",
+   "url": "https://www.lingnan.edu.hk/tc/",
+   "label": "嶺南中學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "74",
+   "url": "https://www.ytt.edu.hk/",
+   "label": "東華三院邱子田紀念中學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "146",
+   "url": "https://www.chw.edu.hk/",
+   "label": "迦密聖道中學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "209",
+   "url": "https://www.mcdhmc.edu.hk/",
+   "label": "馬錦明慈善基金馬陳端喜紀念中學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "253",
+   "url": "https://www.lcp.edu.hk/",
+   "label": "仁濟醫院靚次伯紀念中學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "260",
+   "url": "https://www.hongai.edu.hk/tc/",
+   "label": "嗇色園主辦可藝中學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "90",
+   "url": "https://www.btkchc.edu.hk/",
+   "label": "佛教大光慈航中學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "402",
+   "url": "https://www.delasalle.edu.hk/",
+   "label": "新界喇沙中學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "261",
+   "url": "https://ss.hoyu.edu.hk/",
+   "label": "嗇色園主辦可譽中學暨可譽小學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "456",
+   "url": "https://www.lsc.edu.hk/",
+   "label": "中華聖潔會靈風中學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "436",
+   "url": "https://www.flk.edu.hk/",
+   "label": "中華基督教會馮梁結紀念中學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "401",
+   "url": "https://www.swcs.edu.hk/",
+   "label": "新會商會中學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "270",
+   "url": "https://www.semple.edu.hk/",
+   "label": "深培中學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "374",
+   "url": "https://www.wcbss.edu.hk/",
+   "label": "香港教育工作者聯會黃楚標中學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "19",
+   "url": "https://www.plkylsc.edu.hk/",
+   "label": "保良局姚連生中學首頁（資訊日海報／彈窗，T-049）"
+  },
+  {
+   "school": "368",
+   "url": "https://www.hkmakslo.edu.hk/admission-information/s-1-discretionary-places-2/secondary-1-discretionary-places-allocation-and-admission-talks/",
+   "label": "香港管理專業協會羅桂祥中學中一自行收生簡介會頁（M-212）"
   }
  ],
  "demotes": [

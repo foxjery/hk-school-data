@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updated_at": "2026-12-23T00:05:41Z",
+  "updated_at": "2026-12-23T00:32:16Z",
   "data_years": [
     "2021-22",
     "2023-24",
@@ -17871,6 +17871,18 @@
           "confidence": "high",
           "event_id": "368-2027_28-application_deadline-001",
           "extracted_at": "2026-11-29T08:36:36"
+        },
+        {
+          "type": "info_day",
+          "date": "2027-01-03",
+          "date_end": null,
+          "label": "中一自行收生簡介會（14:00-16:00）",
+          "academic_year": "2027-28",
+          "source_text": "BRIEFING SESSION ON S1 DISCRETIONARY PLACES／中一自行收生簡介會｜Date: 3 January 2027 （Sun）｜Time: 2:00pm to 4:00pm｜Venue: School Hall",
+          "evidence_url": "https://www.hkmakslo.edu.hk/admission-information/s-1-discretionary-places-2/secondary-1-discretionary-places-allocation-and-admission-talks/",
+          "confidence": "verified",
+          "event_id": "368-2027_28-info_day-002",
+          "extracted_at": "2026-12-23T00:22:59Z"
         }
       ],
       "self_healing_active": false
